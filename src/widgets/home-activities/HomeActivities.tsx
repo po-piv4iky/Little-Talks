@@ -1,22 +1,25 @@
 import { useTranslation } from "react-i18next";
 
-import { ACTIVITIES } from "@/entities/activity/config/activities";
+import { ACTIVITIES, ACTIVITY_TABLET_WIDTH } from "@/entities/activity";
 import { StyledText } from "@/shared/ui";
 import { useRouter } from "expo-router";
-import { FlatList, StyleSheet } from "react-native";
+import { FlatList, StyleSheet, useWindowDimensions } from "react-native";
 import { ActivityCard } from "./ActivityCard";
 
 export function HomeActivities() {
   const { t } = useTranslation("activities");
   const router = useRouter();
+  const { width } = useWindowDimensions();
+  const columns = width < ACTIVITY_TABLET_WIDTH ? 1 : 2;
   return (
     <>
       <StyledText variant="headlineLg">{t("sectionTitle")}</StyledText>
       <FlatList
+        key={columns}
         data={ACTIVITIES}
         keyExtractor={(item) => item.id}
-        numColumns={2}
-        columnWrapperStyle={styles.row}
+        numColumns={columns}
+        columnWrapperStyle={columns > 1 ? styles.row : undefined}
         contentContainerStyle={styles.content}
         scrollEnabled={false}
         renderItem={({ item }) => (

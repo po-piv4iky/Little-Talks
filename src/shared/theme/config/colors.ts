@@ -2,7 +2,7 @@ export const COLORS = {
   light: {
     // Backgrounds
     background: "#FFF8F5",
-    bottomPanelBg: "#FFF7F3",
+    bottomPanelBg: "#FFF7F3D9",
     surface: "#FBF2ED",
     surfaceSecondary: "#FFFFFF",
     surfaceTertiary: "#F3E7E0",
@@ -47,7 +47,7 @@ export const COLORS = {
   dark: {
     // Backgrounds
     background: "#1D1A18",
-    bottomPanelBg: "#282320",
+    bottomPanelBg: "#282320DB",
     surface: "#302925",
     surfaceSecondary: "#39312C",
     surfaceTertiary: "#453831",
@@ -92,7 +92,7 @@ export const COLORS = {
   ocean: {
     // Backgrounds
     background: "#0B1924",
-    bottomPanelBg: "#122533",
+    bottomPanelBg: "#122533DB",
     surface: "#142A38",
     surfaceSecondary: "#1C3543",
     surfaceTertiary: "#254351",

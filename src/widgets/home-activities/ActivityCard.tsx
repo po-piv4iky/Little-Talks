@@ -1,7 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 
-import { Activity } from "@/entities/activity";
+import { ActivityCover, type Activity } from "@/entities/activity";
 import { Card, StyledIcon, StyledText } from "@/shared/ui";
 
 interface ActivityCardProps {
@@ -22,7 +22,7 @@ export function ActivityCard({ activity, onPress }: ActivityCardProps) {
       accessibilityLabel={t(`${activity.id}.title`)}
       style={styles.card}
     >
-      <StyledIcon name={activity.icon} />
+      <ActivityCover image={activity.image} />
       <View style={styles.content}>
         <StyledText variant="titleMd">{t(`${activity.id}.title`)}</StyledText>
 
@@ -34,7 +34,7 @@ export function ActivityCard({ activity, onPress }: ActivityCardProps) {
           <StyledIcon name="time-outline" size={15} />
 
           <StyledText variant="labelSm" color="secondary">
-            {activity.duration} min
+            {t("durationMinutes", { count: activity.duration })}
           </StyledText>
         </View>
       </View>
@@ -45,17 +45,13 @@ export function ActivityCard({ activity, onPress }: ActivityCardProps) {
 const styles = StyleSheet.create({
   card: {
     flex: 1,
-    minHeight: 180,
-    gap: 12,
-  },
-  imageContainer: {
-    height: 80,
-    alignItems: "center",
-    justifyContent: "center",
+    overflow: "hidden",
+    padding: 0,
   },
   content: {
     flex: 1,
     gap: 6,
+    padding: 12,
   },
   duration: {
     flexDirection: "row",

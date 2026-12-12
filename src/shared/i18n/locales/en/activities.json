@@ -1,27 +1,76 @@
 {
   "sectionTitle": "Daily Activities",
+  "durationMinutes": "{{count}} min",
+  "vocabulary": "Words",
+  "showTranslationHint": "Show the picture and translation.",
+  "hideTranslationHint": "Hide the picture and translation.",
+  "previousWord": "Previous word",
+  "nextWord": "Next word",
+  "emptyTopic": "There are no phrases in this topic yet.",
+  "notFound": {
+    "title": "Activity not found",
+    "description": "You can choose another activity on the home screen.",
+    "goHome": "Go to Home"
+  },
   "morning": {
     "title": "Good Morning",
-    "description": "Wake up, stretch and start the day together"
+    "description": "Wake up, stretch and start the day together",
+    "topics": {
+      "wakingUp": "Waking up",
+      "affectionateTalk": "Affectionate talk",
+      "planning": "Planning the morning",
+      "questionsAndAnswers": "Question and answer",
+      "breakfast": "Breakfast"
+    }
   },
   "bath": {
     "title": "Bath Time",
-    "description": "Enjoy a warm bath and gentle care"
+    "description": "Enjoy a warm bath and gentle care",
+    "topics": {
+      "water": "Testing the water",
+      "washing": "Washing up",
+      "bubbles": "Playing with bubbles",
+      "drying": "Wrapping up in a towel"
+    }
   },
   "body": {
     "title": "Body & Movement",
-    "description": "Explore movement with gentle exercises and massage"
+    "description": "Explore movement with gentle exercises and massage",
+    "topics": {
+      "toes": "Finding our toes",
+      "movement": "Moving together",
+      "massage": "A gentle massage",
+      "gettingReady": "Washing and dressing"
+    }
   },
   "play": {
     "title": "Play Time",
-    "description": "Discover new things through fun and playful activities"
+    "description": "Discover new things through fun and playful activities",
+    "topics": {
+      "blocks": "Building a tower",
+      "ball": "Rolling a ball",
+      "park": "At the park",
+      "tidying": "Putting toys away"
+    }
   },
   "meal": {
     "title": "Mealtime",
-    "description": "Enjoy a calm and happy feeding time"
+    "description": "Enjoy a calm and happy feeding time",
+    "topics": {
+      "table": "Setting the table",
+      "tastes": "Exploring tastes",
+      "drinks": "Pouring a drink",
+      "finished": "Finishing lunch"
+    }
   },
   "bedtime": {
     "title": "Bedtime",
-    "description": "Slow down, relax and get ready for sleep"
+    "description": "Slow down, relax and get ready for sleep",
+    "topics": {
+      "pajamas": "Putting on pajamas",
+      "story": "Reading a story",
+      "night": "Looking at the night sky",
+      "goodnight": "Saying goodnight"
+    }
   }
 }

@@ -1,6 +1,6 @@
-import { Language } from "@/shared/i18n";
+import { isLanguage, type Language } from "@/shared/i18n";
 import { storage } from "@/shared/storage/storage";
-import { ThemeMode } from "@/shared/theme";
+import { isThemeMode, type ThemeMode } from "@/shared/theme";
 
 import { create } from "zustand";
 import { createJSONStorage, persist } from "zustand/middleware";
@@ -8,17 +8,17 @@ import { createJSONStorage, persist } from "zustand/middleware";
 interface SettingsStore {
   theme: ThemeMode;
   language: Language;
-  hasHydrated: boolean;
   setThemeMode: (theme: ThemeMode) => void;
   setLanguage: (language: Language) => void;
-  setHasHydrated: (value: boolean) => void;
 }
+
+let restoreError: unknown;
+
 export const useSettingsStore = create<SettingsStore>()(
   persist(
     (set) => ({
       theme: "light",
       language: "ru",
-      hasHydrated: false,
 
       setThemeMode: (theme) => {
         set({ theme });
@@ -26,22 +26,37 @@ export const useSettingsStore = create<SettingsStore>()(
       setLanguage: (language) => {
         set({ language });
       },
-      setHasHydrated: (value) => {
-        set({ hasHydrated: value });
-      },
     }),
     {
       name: "settings-store",
       storage: createJSONStorage(() => storage),
-      // Не сохраняем служебный флаг гидратации.
+      skipHydration: true,
       partialize: (state) => ({
         theme: state.theme,
         language: state.language,
       }),
-      // Вызывается после восстановления данных из AsyncStorage.
-      onRehydrateStorage: () => (state) => {
-        state?.setHasHydrated(true);
+      merge(saved, current) {
+        if (!saved || typeof saved !== "object") return current;
+        return {
+          ...current,
+          theme: "theme" in saved && isThemeMode(saved.theme) ? saved.theme : current.theme,
+          language: "language" in saved && isLanguage(saved.language) ? saved.language : current.language,
+        };
       },
+      onRehydrateStorage: () => (_state, error: unknown) => { restoreError = error; },
     },
   ),
 );
+
+export async function restoreSettings() {
+  await useSettingsStore.persist.rehydrate();
+  // Persist reports read and JSON errors through its callback, not the promise.
+  if (!useSettingsStore.persist.hasHydrated()) {
+    if (!(restoreError instanceof SyntaxError)) {
+      throw restoreError ?? new Error("Could not read settings");
+    }
+    console.warn("Invalid settings JSON. Using the in-memory defaults.");
+  }
+  const { theme, language } = useSettingsStore.getState();
+  return { theme, language };
+}

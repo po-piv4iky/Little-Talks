@@ -14,6 +14,6 @@ export type Activity = {
   title: string;
   description: string;
   duration: number;
-  image: string;
+  image: { mobile: number; wide: number };
   icon: ComponentProps<typeof Ionicons>["name"];
 };

@@ -6,12 +6,12 @@ import { GestureHandlerRootView } from "react-native-gesture-handler";
 import { SafeAreaProvider } from "react-native-safe-area-context";
 import { LanguageSync } from "./LanguageSync";
 
-export function AppProviders({ children }: PropsWithChildren) {
+export function AppProviders({ children, onLayout }: PropsWithChildren<{ onLayout: () => void }>) {
   const mode = useSettingsStore((state) => state.theme);
 
   return (
     <SafeAreaProvider>
-      <GestureHandlerRootView style={{ flex: 1 }}>
+      <GestureHandlerRootView style={{ flex: 1 }} onLayout={onLayout}>
         <ThemeProvider mode={mode}>
           <LanguageSync />
           <BottomSheetModalProvider>{children}</BottomSheetModalProvider>
@@ -20,12 +20,3 @@ export function AppProviders({ children }: PropsWithChildren) {
     </SafeAreaProvider>
   );
 }
-// SafeAreaProvider Предоставляет информацию о безопасных областях устройства
-
-// GestureHandlerRootView Корневой контейнер для жестов
-
-// ThemeProvider Предоставляет тему и цвета
-
-// LanguageSync востанавливаем язык из стора и из i18n
-
-// BottomSheetModalProvider Управляет модальными Bottom Sheet

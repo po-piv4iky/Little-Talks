@@ -16,12 +16,13 @@ import type { Tab } from "../config/tabs.config";
 
 interface TabItemProps {
   tab: Tab;
+  compact: boolean;
   focused: boolean;
   onPress: () => void;
   onLongPress?: () => void;
 }
 
-export function TabItem({ tab, focused, onPress, onLongPress }: TabItemProps) {
+export function TabItem({ tab, compact, focused, onPress, onLongPress }: TabItemProps) {
   const { t } = useTranslation("navigation");
   const { colors } = useAppTheme();
 
@@ -30,7 +31,7 @@ export function TabItem({ tab, focused, onPress, onLongPress }: TabItemProps) {
   const translateY = useSharedValue(0);
 
   useEffect(() => {
-    scale.value = withSpring(focused ? 1.05 : 1, {
+    scale.value = withSpring(focused && !compact ? 1.05 : 1, {
       damping: 15,
       stiffness: 180,
     });
@@ -39,8 +40,8 @@ export function TabItem({ tab, focused, onPress, onLongPress }: TabItemProps) {
       duration: 200,
     });
 
-    translateY.value = withSpring(focused ? -2 : 0);
-  }, [focused]);
+    translateY.value = withSpring(focused && !compact ? -2 : 0);
+  }, [compact, focused, opacity, scale, translateY]);
 
   const animatedStyle = useAnimatedStyle(() => ({
     transform: [{ scale: scale.value }, { translateY: translateY.value }],
@@ -50,26 +51,26 @@ export function TabItem({ tab, focused, onPress, onLongPress }: TabItemProps) {
     opacity: opacity.value,
   }));
 
-  const iconColor = focused ? colors.onPrimary : colors.textMuted;
-
-  const textColor = focused ? colors.onPrimary : colors.textSecondary;
+  const activeIconColor = compact ? colors.primary : colors.onPrimary;
+  const activeTextColor = compact ? colors.textPrimary : colors.onPrimary;
+  const iconColor = focused ? activeIconColor : colors.textSecondary;
+  const textColor = focused ? activeTextColor : colors.textSecondary;
 
   return (
     <Pressable
       style={styles.pressable}
       onPress={onPress}
       onLongPress={onLongPress}
-      hitSlop={8}
       accessibilityRole="tab"
-      accessibilityState={{ selected: focused }}
+      aria-selected={focused}
       accessibilityLabel={t(tab.titleKey)}
     >
-      <Animated.View style={[styles.container, animatedStyle]}>
+      <Animated.View style={[styles.container, compact && styles.compactItem, animatedStyle]}>
         <Animated.View
           pointerEvents="none"
           style={[
             styles.activeBackground,
-            { backgroundColor: colors.primary },
+            { backgroundColor: compact ? colors.primary + "26" : colors.primary },
             animatedBackground,
           ]}
         />
@@ -100,6 +101,13 @@ const styles = StyleSheet.create({
     paddingVertical: 7,
     borderRadius: 25,
     gap: 3,
+  },
+  compactItem: {
+    width: "100%",
+    minHeight: 44,
+    paddingHorizontal: 4,
+    paddingVertical: 5,
+    gap: 1,
   },
 
   activeBackground: {

@@ -6,7 +6,10 @@ export const ACTIVITIES: Activity[] = [
     title: "morning.title",
     description: "morning.description",
     duration: 5,
-    image: "morning",
+    image: {
+      mobile: require("@/assets/images/activities/mobile/morning.jpg"),
+      wide: require("@/assets/images/activities/morning.jpg"),
+    },
     icon: "sunny-outline",
   },
   {
@@ -14,7 +17,10 @@ export const ACTIVITIES: Activity[] = [
     title: "activity.bath.title",
     description: "activity.bath.description",
     duration: 7,
-    image: "bath",
+    image: {
+      mobile: require("@/assets/images/activities/mobile/bath.jpg"),
+      wide: require("@/assets/images/activities/bath.jpg"),
+    },
     icon: "water-outline",
   },
   {
@@ -22,7 +28,10 @@ export const ACTIVITIES: Activity[] = [
     title: "activity.body.title",
     description: "activity.body.description",
     duration: 5,
-    image: "body",
+    image: {
+      mobile: require("@/assets/images/activities/mobile/body.jpg"),
+      wide: require("@/assets/images/activities/body.jpg"),
+    },
     icon: "body-outline",
   },
   {
@@ -30,7 +39,10 @@ export const ACTIVITIES: Activity[] = [
     title: "activity.play.title",
     description: "activity.play.description",
     duration: 10,
-    image: "play",
+    image: {
+      mobile: require("@/assets/images/activities/mobile/play.jpg"),
+      wide: require("@/assets/images/activities/play.jpg"),
+    },
     icon: "game-controller-outline",
   },
   {
@@ -38,7 +50,10 @@ export const ACTIVITIES: Activity[] = [
     title: "activity.meal.title",
     description: "activity.meal.description",
     duration: 7,
-    image: "meal",
+    image: {
+      mobile: require("@/assets/images/activities/mobile/meal.jpg"),
+      wide: require("@/assets/images/activities/meal.jpg"),
+    },
     icon: "restaurant-outline",
   },
   {
@@ -46,7 +61,10 @@ export const ACTIVITIES: Activity[] = [
     title: "bedtime.title",
     description: "bedtime.description",
     duration: 5,
-    image: "bedtime",
+    image: {
+      mobile: require("@/assets/images/activities/mobile/bedtime.jpg"),
+      wide: require("@/assets/images/activities/bedtime.jpg"),
+    },
     icon: "moon-outline",
   },
 ];

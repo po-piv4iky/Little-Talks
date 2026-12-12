@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Little Talks</title>
+  <path fill="#BA684C" d="M 12 70 C 5 57 7 39 18 27 C 28 15 44 10 60 12 C 81 14 95 27 96 48 C 96 51 96 54 95 57 C 84 54 72 57 63 65 C 56 71 52 79 51 89 C 42 89 33 87 27 84 L 13 89 C 10 90 8 88 9 85 L 13 74 C 14 72 13 71 12 70 Z"/>
+  <path fill="#668774" d="M 57 89 C 58 73 70 62 86 61 C 104 60 119 72 120 89 C 121 97 119 104 114 110 L 118 119 C 119 122 117 123 115 122 L 102 117 C 96 120 90 121 84 120 C 68 119 56 106 57 89 Z"/>
+  <g fill="none" stroke="#FFF8F5" stroke-linecap="round">
+    <path stroke-width="4.3" d="M 46 46 C 47 42 51 40 55 42 M 65 41 C 66 37 71 36 74 39"/>
+    <path stroke-width="3.6" d="M 71 86 C 73 83 77 83 79 86 M 86 88 C 89 85 92 86 94 89"/>
+  </g>
+</svg>

@@ -1,2 +1,2 @@
-export { useSettingsStore } from "./model/useSettingsStore";
+export { restoreSettings, useSettingsStore } from "./model/useSettingsStore";
 
