@@ -1,0 +1,328 @@
+{
+  "voice": "af_heart",
+  "language": "en-US",
+  "speed": 0.95,
+  "format": "mp3",
+  "phrases": [
+    {
+      "file": "bedtime-1.mp3",
+      "phraseId": "bedtime-1",
+      "topicId": "bedtime-pajamas",
+      "english": "Time for bed, sleepyhead.",
+      "duration": 2.2,
+      "sha256": "675471f02210dae02225e5c82b2324d6431da473e2c7b9ac8d7a44a769406b25"
+    },
+    {
+      "file": "bedtime-2.mp3",
+      "phraseId": "bedtime-2",
+      "topicId": "bedtime-pajamas",
+      "english": "Let's put on your pajamas.",
+      "duration": 2.125,
+      "sha256": "9bb06f63ec3872bb7b65aacdd2a43d1587749b470d47ba8c2e5dc777dfe99419"
+    },
+    {
+      "file": "bedtime-3.mp3",
+      "phraseId": "bedtime-3",
+      "topicId": "bedtime-story",
+      "english": "Pick a book for a bedtime story.",
+      "duration": 2.45,
+      "sha256": "2acd44434efb768aa3c21756f51995b0ecd22c541e65f8a5817864e634079b38"
+    },
+    {
+      "file": "bedtime-4.mp3",
+      "phraseId": "bedtime-4",
+      "topicId": "bedtime-goodnight",
+      "english": "Goodnight, sleep tight.",
+      "duration": 2.0,
+      "sha256": "477f829bed432afa3ada1082b46b279f15eb5634fce92f109b1d4d66b9368b99"
+    },
+    {
+      "file": "bedtime-5.mp3",
+      "phraseId": "bedtime-5",
+      "topicId": "bedtime-night",
+      "english": "I love you to the moon and back.",
+      "duration": 2.3,
+      "sha256": "06fbd428dbbb6fd39993b841a463489b6119e626d28ddd69db1d9b3c609c57c8"
+    },
+    {
+      "file": "bedtime-6.mp3",
+      "phraseId": "bedtime-6",
+      "topicId": "bedtime-pajamas",
+      "english": "These pajamas are so soft. Can you find the sleeve?",
+      "duration": 3.85,
+      "sha256": "5733f5938be161d730526bcb32356b4f86a57b258aafd605f1623e022650063c"
+    },
+    {
+      "file": "bedtime-7.mp3",
+      "phraseId": "bedtime-7",
+      "topicId": "bedtime-pajamas",
+      "english": "One last button and you're ready.",
+      "duration": 2.325,
+      "sha256": "adb0eaf4f34db5d0753f826f11bcec46f074b350b300d554a8b770791e9e5c13"
+    },
+    {
+      "file": "bedtime-8.mp3",
+      "phraseId": "bedtime-8",
+      "topicId": "bedtime-story",
+      "english": "Shall we read a story together?",
+      "duration": 2.2,
+      "sha256": "3c1c9715b2a26b47f58f446704fb022484511dc9f7fbc3d34ee1a80c21b11de9"
+    },
+    {
+      "file": "bedtime-9.mp3",
+      "phraseId": "bedtime-9",
+      "topicId": "bedtime-story",
+      "english": "Yes! Can I turn the page?",
+      "duration": 2.175,
+      "sha256": "a683e380b335a7220dbe70995b5b953ea53f65c4ff196ad399424dcce45ba06c"
+    },
+    {
+      "file": "bedtime-10.mp3",
+      "phraseId": "bedtime-10",
+      "topicId": "bedtime-night",
+      "english": "Can you see the moon in the dark sky?",
+      "duration": 2.525,
+      "sha256": "3636e39dd39c282fec7b291399a5c9c9b5c6f1b2b533ce02197111a48d6b574c"
+    },
+    {
+      "file": "bedtime-11.mp3",
+      "phraseId": "bedtime-11",
+      "topicId": "bedtime-night",
+      "english": "Yes, and there's a star beside it!",
+      "duration": 2.525,
+      "sha256": "3f60745c9f2fd542567efe8ca47d6149555537d6854caa06e7e7ee260f70dfab"
+    },
+    {
+      "file": "bedtime-12.mp3",
+      "phraseId": "bedtime-12",
+      "topicId": "bedtime-goodnight",
+      "english": "Put your head on your pillow. Here's your blanket.",
+      "duration": 3.0,
+      "sha256": "f4fc166c838963a481da52101f3b4262644da270f27c303c77625b72c28d1397"
+    },
+    {
+      "file": "bedtime-13.mp3",
+      "phraseId": "bedtime-13",
+      "topicId": "bedtime-goodnight",
+      "english": "Are you cozy now? Goodnight, my love.",
+      "duration": 2.875,
+      "sha256": "725e45f0b158ad0206128b3ffcafea31fdcd1926740acfbb55015e2e82b52328"
+    },
+    {
+      "file": "bedtime-14.mp3",
+      "phraseId": "bedtime-14",
+      "topicId": "bedtime-pajamas",
+      "english": "Your pajamas are in the bottom drawer.",
+      "duration": 2.7,
+      "sha256": "8c53e8443341cf04b1d3e0a6e7586b71fb93b4be2547c2755125c34f8bdcbccb"
+    },
+    {
+      "file": "bedtime-15.mp3",
+      "phraseId": "bedtime-15",
+      "topicId": "bedtime-pajamas",
+      "english": "I want the ones with stripes!",
+      "duration": 2.1,
+      "sha256": "4ed4b4f360e2302a2725d6efad5e2d0062219d0cb09b802a7cf4017332bd3579"
+    },
+    {
+      "file": "bedtime-16.mp3",
+      "phraseId": "bedtime-16",
+      "topicId": "bedtime-pajamas",
+      "english": "Does this top go with these pants?",
+      "duration": 2.325,
+      "sha256": "26b359bc4a845a4f26c8317a21423e2b21b45f1c52880caaf3bc106b41a08cc5"
+    },
+    {
+      "file": "bedtime-17.mp3",
+      "phraseId": "bedtime-17",
+      "topicId": "bedtime-pajamas",
+      "english": "Oops, my top is inside out!",
+      "duration": 2.325,
+      "sha256": "479d7e5bf868b0d570779dbd1c47a479424ab3da54457e2c275f1931d4c88130"
+    },
+    {
+      "file": "bedtime-18.mp3",
+      "phraseId": "bedtime-18",
+      "topicId": "bedtime-pajamas",
+      "english": "Hold the bottom while I pull up the zipper.",
+      "duration": 2.9,
+      "sha256": "d986c4ac7edb576a35646858a27710a3095445920502a58c0b398c05d2bb9601"
+    },
+    {
+      "file": "bedtime-19.mp3",
+      "phraseId": "bedtime-19",
+      "topicId": "bedtime-pajamas",
+      "english": "Can you get both feet through the legs of your pajamas?",
+      "duration": 3.375,
+      "sha256": "656f60f223f6d21e25c2065353403d128738cfee76d493286eca98c921be8d89"
+    },
+    {
+      "file": "bedtime-20.mp3",
+      "phraseId": "bedtime-20",
+      "topicId": "bedtime-story",
+      "english": "What's on the cover of this book?",
+      "duration": 2.175,
+      "sha256": "10cbf94424852068be0bc50e44f8964d2ea6414fa06bb96f2b565c72930479a1"
+    },
+    {
+      "file": "bedtime-21.mp3",
+      "phraseId": "bedtime-21",
+      "topicId": "bedtime-story",
+      "english": "There's a little rabbit in the picture.",
+      "duration": 2.45,
+      "sha256": "3a79a57d305f3f2bfaab257818eec5bf45d9156c3bf74f172288f72a94401769"
+    },
+    {
+      "file": "bedtime-22.mp3",
+      "phraseId": "bedtime-22",
+      "topicId": "bedtime-story",
+      "english": "Where will the rabbit hide?",
+      "duration": 2.05,
+      "sha256": "ced3089daa3c6c2d3d0805bad67d76fce08c0005d047b6547718ab40f0a0689a"
+    },
+    {
+      "file": "bedtime-23.mp3",
+      "phraseId": "bedtime-23",
+      "topicId": "bedtime-story",
+      "english": "Look behind that tree!",
+      "duration": 2.025,
+      "sha256": "59fd111bd29e5074b72ac725c8583670082a873d91144f8d037205951b1e79a4"
+    },
+    {
+      "file": "bedtime-24.mp3",
+      "phraseId": "bedtime-24",
+      "topicId": "bedtime-story",
+      "english": "Let's whisper so the fox can't hear us.",
+      "duration": 2.7,
+      "sha256": "f3bd6f5a4a6f5758b28f0f7f22721e01c5f1416e475f3e8056dfdf93f0f6225b"
+    },
+    {
+      "file": "bedtime-25.mp3",
+      "phraseId": "bedtime-25",
+      "topicId": "bedtime-story",
+      "english": "What do you think happens next?",
+      "duration": 2.2,
+      "sha256": "007efec656a40f02e9f522dc339bdb59aa842c3b8e6384d485b8ee24ebe749f8"
+    },
+    {
+      "file": "bedtime-26.mp3",
+      "phraseId": "bedtime-26",
+      "topicId": "bedtime-story",
+      "english": "That's the end. Which part did you like best?",
+      "duration": 3.05,
+      "sha256": "1ee25b7b42a182ad531b377d1a9b6877551b8845dbdda62e1a5aa953e016218f"
+    },
+    {
+      "file": "bedtime-27.mp3",
+      "phraseId": "bedtime-27",
+      "topicId": "bedtime-night",
+      "english": "Come to the window and look outside.",
+      "duration": 2.6,
+      "sha256": "f131b4aa38fc8c4b42e9487bcd67b2afe3a3f2d21e1667a5a958f2bbe869e3fa"
+    },
+    {
+      "file": "bedtime-28.mp3",
+      "phraseId": "bedtime-28",
+      "topicId": "bedtime-night",
+      "english": "A cloud is hiding the moon!",
+      "duration": 2.1,
+      "sha256": "6217a096e64a8710c1f073693f61e44cf26f10f603328faee30eb20fbcd6add7"
+    },
+    {
+      "file": "bedtime-29.mp3",
+      "phraseId": "bedtime-29",
+      "topicId": "bedtime-night",
+      "english": "That star is so bright!",
+      "duration": 2.0,
+      "sha256": "32403edc1857b2db113eedb791a2a8868c57a3a20ff7c1276ffb05cb84918eff"
+    },
+    {
+      "file": "bedtime-30.mp3",
+      "phraseId": "bedtime-30",
+      "topicId": "bedtime-night",
+      "english": "See the streetlight by the gate?",
+      "duration": 2.225,
+      "sha256": "b0e20236cc956d38ccf2f02820ff8175919c64ab6a6774063411260e18eb4201"
+    },
+    {
+      "file": "bedtime-31.mp3",
+      "phraseId": "bedtime-31",
+      "topicId": "bedtime-night",
+      "english": "The street is quiet now.",
+      "duration": 2.025,
+      "sha256": "d0bdc0f8130af1672ce53226ca663ad68c4e7cb36016fff9e5ae3e425d43afa1"
+    },
+    {
+      "file": "bedtime-32.mp3",
+      "phraseId": "bedtime-32",
+      "topicId": "bedtime-night",
+      "english": "Can you hear the rain on the roof?",
+      "duration": 2.2,
+      "sha256": "a36654deab4781fa115f5e732dc6a2c96530c61584c432cc73663ea6c147aa01"
+    },
+    {
+      "file": "bedtime-33.mp3",
+      "phraseId": "bedtime-33",
+      "topicId": "bedtime-night",
+      "english": "Let's close the curtains and say goodnight to the moon.",
+      "duration": 3.525,
+      "sha256": "97519bc1c9799b7d93953f5659ed4ef63cda76a83933cc632eea1270a844b336"
+    },
+    {
+      "file": "bedtime-34.mp3",
+      "phraseId": "bedtime-34",
+      "topicId": "bedtime-goodnight",
+      "english": "Shall we tuck in your teddy bear too?",
+      "duration": 2.375,
+      "sha256": "f9d15158efb345edd11792f3a1f07fb4de66670174d1dc5e8742c39e586eb453"
+    },
+    {
+      "file": "bedtime-35.mp3",
+      "phraseId": "bedtime-35",
+      "topicId": "bedtime-goodnight",
+      "english": "Can you leave the night-light on?",
+      "duration": 2.175,
+      "sha256": "7fd96458d826321b25c220e5467c55581daa286a52452cdca843e634110bf2d8"
+    },
+    {
+      "file": "bedtime-36.mp3",
+      "phraseId": "bedtime-36",
+      "topicId": "bedtime-goodnight",
+      "english": "Which lullaby would you like me to sing?",
+      "duration": 2.475,
+      "sha256": "812630f1d29fccc4c4150687e2d113aeae2fcca2ce183df690cca0a1b06f5dc2"
+    },
+    {
+      "file": "bedtime-37.mp3",
+      "phraseId": "bedtime-37",
+      "topicId": "bedtime-goodnight",
+      "english": "Close your eyes and listen to the song.",
+      "duration": 2.775,
+      "sha256": "032efa64835320711f81ddc45f2f711b3b6e4e2829709853bf36f8a57d5a65ac"
+    },
+    {
+      "file": "bedtime-38.mp3",
+      "phraseId": "bedtime-38",
+      "topicId": "bedtime-goodnight",
+      "english": "I'll sit beside you for a little while.",
+      "duration": 2.525,
+      "sha256": "ef0ce6863c25e50bc909dec8e4274685384ec9084ff5d3fa659e8e61b67c4a4c"
+    },
+    {
+      "file": "bedtime-39.mp3",
+      "phraseId": "bedtime-39",
+      "topicId": "bedtime-goodnight",
+      "english": "Let's play together again tomorrow.",
+      "duration": 2.45,
+      "sha256": "974b15ecc5c6be3873d2566f0f5230b892a93981ead8b7ba625f83df69931cb5"
+    },
+    {
+      "file": "bedtime-40.mp3",
+      "phraseId": "bedtime-40",
+      "topicId": "bedtime-goodnight",
+      "english": "See you in the morning, my little star.",
+      "duration": 2.6,
+      "sha256": "333d2d6b4a27b95f8ec4e44d70dfcd89a9b76702ca816f5600ae6a3726141315"
+    }
+  ]
+}

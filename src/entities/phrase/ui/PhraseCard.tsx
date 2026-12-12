@@ -6,6 +6,7 @@ import { StyledIcon, StyledText } from "@/shared/ui";
 import { speak } from "@/shared/speech";
 import type { Phrase } from "../model/phrase.types";
 
+
 interface PhraseCardProps {
   phrase: Phrase;
 }

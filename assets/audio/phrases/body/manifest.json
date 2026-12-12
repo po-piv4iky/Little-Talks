@@ -1,0 +1,328 @@
+{
+  "voice": "af_heart",
+  "language": "en-US",
+  "speed": 0.95,
+  "format": "mp3",
+  "phrases": [
+    {
+      "file": "body-1.mp3",
+      "phraseId": "body-1",
+      "topicId": "body-getting-ready",
+      "english": "Let's brush our teeth.",
+      "duration": 1.85,
+      "sha256": "21bcb25c7f1975cd12e2df8b51c25d0a866ab039801c0eb2f2098114a7c3cfd0"
+    },
+    {
+      "file": "body-2.mp3",
+      "phraseId": "body-2",
+      "topicId": "body-getting-ready",
+      "english": "Wash your hands with soap.",
+      "duration": 2.025,
+      "sha256": "04c556674f0e6bfe234ecea022acf8839b2d5adf2a003d16741fa87c16c018c8"
+    },
+    {
+      "file": "body-3.mp3",
+      "phraseId": "body-3",
+      "topicId": "body-getting-ready",
+      "english": "Let's brush your hair.",
+      "duration": 1.85,
+      "sha256": "adde53905301b68f6dcb512c681434f51d774bb6bb503606287d3b48819add45"
+    },
+    {
+      "file": "body-4.mp3",
+      "phraseId": "body-4",
+      "topicId": "body-getting-ready",
+      "english": "Time to get dressed.",
+      "duration": 1.85,
+      "sha256": "54791291628bb79bbe65fbf6f172a3eef887c79e4be3a2eb9da11d47d2afdf04"
+    },
+    {
+      "file": "body-5.mp3",
+      "phraseId": "body-5",
+      "topicId": "body-getting-ready",
+      "english": "Look how clean you are!",
+      "duration": 1.826,
+      "sha256": "5e7745e7a8fca83baa76eda151c73fc11e694ef4f636762c4ec579ffc6798d00"
+    },
+    {
+      "file": "body-6.mp3",
+      "phraseId": "body-6",
+      "topicId": "body-toes",
+      "english": "Where are your toes?",
+      "duration": 1.775,
+      "sha256": "22768ad1e1f643431baf22c09d13fe448696268a2594b0d2f4badfddc256d15b"
+    },
+    {
+      "file": "body-7.mp3",
+      "phraseId": "body-7",
+      "topicId": "body-toes",
+      "english": "There they are! Can you wiggle them?",
+      "duration": 2.45,
+      "sha256": "669c8994b85a3226aef6d5732784e767c0c7324b16c126b61bba8bbbf3849e4b"
+    },
+    {
+      "file": "body-8.mp3",
+      "phraseId": "body-8",
+      "topicId": "body-toes",
+      "english": "Touch your foot with your fingers.",
+      "duration": 2.225,
+      "sha256": "e354778cd17c9bc67b742e55e4ceab82d676bbcc5ceded30dd1dbd73e699283b"
+    },
+    {
+      "file": "body-9.mp3",
+      "phraseId": "body-9",
+      "topicId": "body-movement",
+      "english": "Can you bend your knees?",
+      "duration": 1.9,
+      "sha256": "5bf9fd9692463e591641dc38f559dbfa7eb9a0617330ac4f94724537c935cd04"
+    },
+    {
+      "file": "body-10.mp3",
+      "phraseId": "body-10",
+      "topicId": "body-movement",
+      "english": "Now reach up high with both arms.",
+      "duration": 2.575,
+      "sha256": "6d184342c9af9e63c1571655e8b5dfafb69badd8953ec5bb45ee7dd551ad505f"
+    },
+    {
+      "file": "body-11.mp3",
+      "phraseId": "body-11",
+      "topicId": "body-massage",
+      "english": "Would you like a gentle back rub?",
+      "duration": 2.375,
+      "sha256": "220abf4d716d9aaef877d1056437a8a3350a8c338cd65670bdf9dd3235a2e9d0"
+    },
+    {
+      "file": "body-12.mp3",
+      "phraseId": "body-12",
+      "topicId": "body-massage",
+      "english": "Shall I rub your shoulders or stop?",
+      "duration": 2.5,
+      "sha256": "b5a8e8846bbc5addde562cdd47d62767210027e23fd5855572ee005a60e8b02b"
+    },
+    {
+      "file": "body-13.mp3",
+      "phraseId": "body-13",
+      "topicId": "body-massage",
+      "english": "Stop, please.",
+      "duration": 1.8,
+      "sha256": "2827a080b9c80154e785b0c78f0f41b3d20b4eb0f8d61a2b205c33163c1f28e1"
+    },
+    {
+      "file": "body-14.mp3",
+      "phraseId": "body-14",
+      "topicId": "body-getting-ready",
+      "english": "Here's your brush. Shall we brush your hair?",
+      "duration": 2.675,
+      "sha256": "0f416c3808287399fa736f58a31bbb2f273f230e9017b0718892e6052092a7f7"
+    },
+    {
+      "file": "body-15.mp3",
+      "phraseId": "body-15",
+      "topicId": "body-toes",
+      "english": "Can you tap your toes on the floor?",
+      "duration": 2.45,
+      "sha256": "1a3d491e7d5d9311dae4c53347bc24229c48a0043606ba7545f2978190253190"
+    },
+    {
+      "file": "body-16.mp3",
+      "phraseId": "body-16",
+      "topicId": "body-toes",
+      "english": "Show me your heel.",
+      "duration": 1.7,
+      "sha256": "51b2677503a718b27d12613df7c851eb0075097f54a3f382bc35657309413bfa"
+    },
+    {
+      "file": "body-17.mp3",
+      "phraseId": "body-17",
+      "topicId": "body-toes",
+      "english": "Let's count the toes on one foot.",
+      "duration": 2.426,
+      "sha256": "b3166835c272caedcb67f35c994b3efc8dcfbbf10d5c53ebfdcd406fd8abaea6"
+    },
+    {
+      "file": "body-18.mp3",
+      "phraseId": "body-18",
+      "topicId": "body-toes",
+      "english": "Which finger is your thumb?",
+      "duration": 2.05,
+      "sha256": "fe08a463f7f7c56d1d4fccb5d06dab2a61f300fa4d7df2ee87ec8380573dada0"
+    },
+    {
+      "file": "body-19.mp3",
+      "phraseId": "body-19",
+      "topicId": "body-toes",
+      "english": "Can you tiptoe like a quiet little mouse?",
+      "duration": 2.8,
+      "sha256": "8d4708bdbb9d5da44cb689e888142439816bceb9aec70974b3cab4dba0ce8ba6"
+    },
+    {
+      "file": "body-20.mp3",
+      "phraseId": "body-20",
+      "topicId": "body-toes",
+      "english": "Does the rug tickle your bare feet?",
+      "duration": 2.475,
+      "sha256": "790ca827eeaf5f622c574171cd980afb775b9ac9ecaef498f3ff8930718da55d"
+    },
+    {
+      "file": "body-21.mp3",
+      "phraseId": "body-21",
+      "topicId": "body-toes",
+      "english": "Can your big toes touch each other?",
+      "duration": 2.475,
+      "sha256": "2403589672df0338dee26333d15329197903da0e147df2dfa0c6a2c7a3b8348a"
+    },
+    {
+      "file": "body-22.mp3",
+      "phraseId": "body-22",
+      "topicId": "body-movement",
+      "english": "Let's jump over this line.",
+      "duration": 2.2,
+      "sha256": "d9deb755a8fad6f04736d9940335c77b1d15b7741344573edaa55e8405332ebe"
+    },
+    {
+      "file": "body-23.mp3",
+      "phraseId": "body-23",
+      "topicId": "body-movement",
+      "english": "Can you hop on one foot?",
+      "duration": 2.025,
+      "sha256": "81d07122243c1291b5345c312eb5cc71f1522f89e3c77c4f7c71e78a9f82c8a2"
+    },
+    {
+      "file": "body-24.mp3",
+      "phraseId": "body-24",
+      "topicId": "body-movement",
+      "english": "Turn around so I can see your back.",
+      "duration": 2.525,
+      "sha256": "49cc7b234ff4b012776d6854d10f7e395717bc1880ee1c43dba109f433c4e634"
+    },
+    {
+      "file": "body-25.mp3",
+      "phraseId": "body-25",
+      "topicId": "body-movement",
+      "english": "Let's clap our hands to the music.",
+      "duration": 2.45,
+      "sha256": "fbba13f45275ac5233b772112763e6bb3a334fec660d8f6eeda2e55fa9c47a54"
+    },
+    {
+      "file": "body-26.mp3",
+      "phraseId": "body-26",
+      "topicId": "body-movement",
+      "english": "Can you march like a soldier?",
+      "duration": 2.1,
+      "sha256": "835d71d68a2707ce4d880615e576959ef33b657b96372aa6398a31aa5bb38626"
+    },
+    {
+      "file": "body-27.mp3",
+      "phraseId": "body-27",
+      "topicId": "body-movement",
+      "english": "Stretch your arms out like wings.",
+      "duration": 2.325,
+      "sha256": "5eda5a4ad5a5f4aa65bf95816c5d038d9ee0dfb6521ae5ee5492fb54079e6827"
+    },
+    {
+      "file": "body-28.mp3",
+      "phraseId": "body-28",
+      "topicId": "body-movement",
+      "english": "Let's take one big step together.",
+      "duration": 2.625,
+      "sha256": "e8bfe08773ae96a081706f4c587f968a3ccfcb86cbe716a53fdf7593d5a9c57c"
+    },
+    {
+      "file": "body-29.mp3",
+      "phraseId": "body-29",
+      "topicId": "body-movement",
+      "english": "When the music stops, stand still!",
+      "duration": 2.6,
+      "sha256": "fc19aacb43b91d5ecdb995d03c7ad7b1d733f3f678d8c99287957980379289d3"
+    },
+    {
+      "file": "body-30.mp3",
+      "phraseId": "body-30",
+      "topicId": "body-massage",
+      "english": "My hands are warm now. Want to feel?",
+      "duration": 2.825,
+      "sha256": "0a0f6f23c2656dc8cd2dfdeebeda5ccdfc33951c1695f80534727336a1c59931"
+    },
+    {
+      "file": "body-31.mp3",
+      "phraseId": "body-31",
+      "topicId": "body-massage",
+      "english": "Can I draw a circle on your palm?",
+      "duration": 2.4,
+      "sha256": "1e7c33793e30b464bec11f4ec8634591a00563f85375a50e34fc2e2609e98b28"
+    },
+    {
+      "file": "body-32.mp3",
+      "phraseId": "body-32",
+      "topicId": "body-massage",
+      "english": "Does that tickle?",
+      "duration": 1.725,
+      "sha256": "16690b78d36813866c87d0eb7526101566a03919b0418f77e4d003eb0b2c6884"
+    },
+    {
+      "file": "body-33.mp3",
+      "phraseId": "body-33",
+      "topicId": "body-massage",
+      "english": "A little slower, please.",
+      "duration": 2.0,
+      "sha256": "fb8e7a8a1fe81c14cea1667c2966d7b95f17f4447ffd408150db2c5b13b62b6e"
+    },
+    {
+      "file": "body-34.mp3",
+      "phraseId": "body-34",
+      "topicId": "body-massage",
+      "english": "Let's relax our shoulders together.",
+      "duration": 2.575,
+      "sha256": "dab344f4ffed510a67a0cd0a3fab410f8910a2344f00a7641aa431fde1467453"
+    },
+    {
+      "file": "body-35.mp3",
+      "phraseId": "body-35",
+      "topicId": "body-massage",
+      "english": "Where would you like me to start?",
+      "duration": 2.125,
+      "sha256": "24c673d4c67ce999d3f43cdaac43dbbaa763b49ff5dfc8c47f2d1ff57f3c0a56"
+    },
+    {
+      "file": "body-36.mp3",
+      "phraseId": "body-36",
+      "topicId": "body-massage",
+      "english": "That's enough? Okay, all done.",
+      "duration": 2.475,
+      "sha256": "54de9525240f4237f3e66c08eabf93ed1cdf470d734183c87244047f9fed1849"
+    },
+    {
+      "file": "body-37.mp3",
+      "phraseId": "body-37",
+      "topicId": "body-getting-ready",
+      "english": "Shall we put some toothpaste on your toothbrush?",
+      "duration": 2.875,
+      "sha256": "370db7069c34e6c176216b73bfb90580aaef57a9ba2134f0edcdaa12095987aa"
+    },
+    {
+      "file": "body-38.mp3",
+      "phraseId": "body-38",
+      "topicId": "body-getting-ready",
+      "english": "Smile at yourself in the mirror.",
+      "duration": 2.225,
+      "sha256": "82c66eb9b65ee5bb13683f76a88433ee3cd7268ea4a93644d8b006ca140ee66b"
+    },
+    {
+      "file": "body-39.mp3",
+      "phraseId": "body-39",
+      "topicId": "body-getting-ready",
+      "english": "Which shirt would you like to wear?",
+      "duration": 2.125,
+      "sha256": "de3f0b0590238ed38f91e0388869f922529bf5f4ea657232035a3cc38d1e9dce"
+    },
+    {
+      "file": "body-40.mp3",
+      "phraseId": "body-40",
+      "topicId": "body-getting-ready",
+      "english": "One arm in each sleeve. Can you do up the top button?",
+      "duration": 3.55,
+      "sha256": "3f7271409b09318ad4c75ee1d40c0739380ccca72b844157d5a8d082c10b5bdd"
+    }
+  ]
+}

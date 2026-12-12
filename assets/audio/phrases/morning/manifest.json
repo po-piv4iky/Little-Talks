@@ -1,0 +1,424 @@
+{
+  "voice": "af_heart",
+  "language": "en-US",
+  "speed": 0.95,
+  "format": "mp3",
+  "phrases": [
+    {
+      "file": "morning-1.mp3",
+      "phraseId": "morning-1",
+      "topicId": "morning-affectionate-talk",
+      "english": "Good morning, sweetheart!",
+      "duration": 2.075,
+      "sha256": "054bf3ddb402779b42b4862c16b36a97e263a146c1ef37454119a98c6527478a"
+    },
+    {
+      "file": "morning-2.mp3",
+      "phraseId": "morning-2",
+      "topicId": "morning-questions-and-answers",
+      "english": "Did you sleep well?",
+      "duration": 1.775,
+      "sha256": "3e6ea986257c145ca366eceb854cb746c95db5f534cbf5e6b0cfed6460e79754"
+    },
+    {
+      "file": "morning-3.mp3",
+      "phraseId": "morning-3",
+      "topicId": "morning-waking-up",
+      "english": "Let's get up!",
+      "duration": 1.65,
+      "sha256": "5220f8d5211da5363532533d148de66272bf19e01858a2da7fda55934262bb7c"
+    },
+    {
+      "file": "morning-4.mp3",
+      "phraseId": "morning-4",
+      "topicId": "morning-waking-up",
+      "english": "Let's open the curtains.",
+      "duration": 2.05,
+      "sha256": "34ddecd80b40fc8889606a1a648542c9c0929d72a59959d92df13eb47cd094d7"
+    },
+    {
+      "file": "morning-5.mp3",
+      "phraseId": "morning-5",
+      "topicId": "morning-waking-up",
+      "english": "Time to wake up. Let's stretch!",
+      "duration": 2.575,
+      "sha256": "f3104949a939b7fa76c881bb364648f1806429589ee2c62844b7d34401c6dc5f"
+    },
+    {
+      "file": "morning-6.mp3",
+      "phraseId": "morning-13",
+      "topicId": "morning-waking-up",
+      "english": "Are you still sleepy?",
+      "duration": 1.925,
+      "sha256": "a52a3e8edd2290dbcce55068ff39f5e3fd764a4076b7027df668a87f9d53b06e"
+    },
+    {
+      "file": "morning-7.mp3",
+      "phraseId": "morning-14",
+      "topicId": "morning-waking-up",
+      "english": "Just one more minute, please.",
+      "duration": 2.25,
+      "sha256": "c20b5f40d54f1833f21e66a01862f043ca9fb6fba47b6d0ce8b7b939aff6350c"
+    },
+    {
+      "file": "morning-8.mp3",
+      "phraseId": "morning-15",
+      "topicId": "morning-waking-up",
+      "english": "Can you hear the birds outside?",
+      "duration": 2.275,
+      "sha256": "8f364c390087417aee742a4ece8cb661f52932d89ac3b712e8aee3948bb99887"
+    },
+    {
+      "file": "morning-9.mp3",
+      "phraseId": "morning-16",
+      "topicId": "morning-waking-up",
+      "english": "I can hear them!",
+      "duration": 1.725,
+      "sha256": "4cbba11a54cc88c7740cb2417dabce7e7eacc84fdf54023af55f57fdc1bb3013"
+    },
+    {
+      "file": "morning-10.mp3",
+      "phraseId": "morning-17",
+      "topicId": "morning-waking-up",
+      "english": "Shall we wake up your teddy bear?",
+      "duration": 2.15,
+      "sha256": "85751b3d6b421d5018e029330ffb63c1aef08d48ad83cba430e684499fcbfe7e"
+    },
+    {
+      "file": "morning-11.mp3",
+      "phraseId": "morning-18",
+      "topicId": "morning-waking-up",
+      "english": "Wake up, Teddy!",
+      "duration": 1.725,
+      "sha256": "2ed3e313b4068621be5b799fa5f877267327265797abffd6296849aed01433dc"
+    },
+    {
+      "file": "morning-12.mp3",
+      "phraseId": "morning-19",
+      "topicId": "morning-waking-up",
+      "english": "Where are your slippers?",
+      "duration": 1.8,
+      "sha256": "c4ee2c7824d25764c356b95445ec09c95cfd940378af75dadaf409cebce8f6ad"
+    },
+    {
+      "file": "morning-13.mp3",
+      "phraseId": "morning-20",
+      "topicId": "morning-waking-up",
+      "english": "They're under the bed!",
+      "duration": 1.775,
+      "sha256": "b22e5a61644e317edd4cc7243d84618520adcc21c70a1c935dac2bab53f5eaaf"
+    },
+    {
+      "file": "morning-14.mp3",
+      "phraseId": "morning-21",
+      "topicId": "morning-waking-up",
+      "english": "Okay, I'm getting up!",
+      "duration": 2.025,
+      "sha256": "1842841ae2623354ca7cad8ebd790e0a3f23ab44b658e663adbda5e15f17ca96"
+    },
+    {
+      "file": "morning-15.mp3",
+      "phraseId": "morning-6",
+      "topicId": "morning-affectionate-talk",
+      "english": "Would you like a hug or a kiss?",
+      "duration": 2.275,
+      "sha256": "c767c2db3f6d3c262f9153ee0d8f2afc1a98f646afb8cc866d7934102e0cc65e"
+    },
+    {
+      "file": "morning-16.mp3",
+      "phraseId": "morning-7",
+      "topicId": "morning-affectionate-talk",
+      "english": "A hug, please!",
+      "duration": 1.85,
+      "sha256": "66613acf39adc90bd792128713b3f48ad81264d31321610fa2fdfab9efa533fa"
+    },
+    {
+      "file": "morning-17.mp3",
+      "phraseId": "morning-8",
+      "topicId": "morning-planning",
+      "english": "What shall we do first today?",
+      "duration": 2.075,
+      "sha256": "d95bd112bf5d80946845d21e9930278931802c74c19535551c88816e560956f4"
+    },
+    {
+      "file": "morning-18.mp3",
+      "phraseId": "morning-9",
+      "topicId": "morning-planning",
+      "english": "First let's get dressed. Then we can play.",
+      "duration": 3.2,
+      "sha256": "26e70675bf9093881de50705012b009e48fb0b462c728d5ceeb864cdb91bbe2f"
+    },
+    {
+      "file": "morning-19.mp3",
+      "phraseId": "morning-10",
+      "topicId": "morning-questions-and-answers",
+      "english": "I slept well. I had a funny dream!",
+      "duration": 2.85,
+      "sha256": "3ce5af7247ce1fd82e56bd78b7c992f939bf03251aa1600a6f710d0c8d675fc7"
+    },
+    {
+      "file": "morning-20.mp3",
+      "phraseId": "morning-11",
+      "topicId": "morning-breakfast",
+      "english": "Would you like milk in your porridge?",
+      "duration": 2.25,
+      "sha256": "18b35c4a4a80b4b105b8bfe4e8a080c4070df8e30c6c1f79d43de1479e5ff23d"
+    },
+    {
+      "file": "morning-21.mp3",
+      "phraseId": "morning-12",
+      "topicId": "morning-breakfast",
+      "english": "Yes, please. Can I have a spoon?",
+      "duration": 2.575,
+      "sha256": "a7209d5f86845f19781e1148b20c8eb56e9f388c78da7df7bb89b2463332deea"
+    },
+    {
+      "file": "morning-22.mp3",
+      "phraseId": "morning-22",
+      "topicId": "morning-affectionate-talk",
+      "english": "Come sit on my lap.",
+      "duration": 1.85,
+      "sha256": "76c432b4cd3399212f3c926df03db1342cc6dfee29dbfb27f17f656817028f5d"
+    },
+    {
+      "file": "morning-23.mp3",
+      "phraseId": "morning-23",
+      "topicId": "morning-affectionate-talk",
+      "english": "Can we cuddle for a minute?",
+      "duration": 2.0,
+      "sha256": "08edbede1e4268b0a6141e49de9b847713ca797622ffb4dc03c1035e9eb78e7e"
+    },
+    {
+      "file": "morning-24.mp3",
+      "phraseId": "morning-24",
+      "topicId": "morning-affectionate-talk",
+      "english": "Would you like a kiss on your cheek?",
+      "duration": 2.25,
+      "sha256": "0f6aa77f704fa3f944267edaaba4a94fb6774d6879c9db3b2c7c9a0ea088f328"
+    },
+    {
+      "file": "morning-25.mp3",
+      "phraseId": "morning-25",
+      "topicId": "morning-affectionate-talk",
+      "english": "Can I hold your hand?",
+      "duration": 1.826,
+      "sha256": "aa39098baf49c606a8d172682258912f24a9ed34be0e4539c56640bcf6b12777"
+    },
+    {
+      "file": "morning-26.mp3",
+      "phraseId": "morning-26",
+      "topicId": "morning-affectionate-talk",
+      "english": "I love you just the way you are.",
+      "duration": 2.225,
+      "sha256": "5935300bc34ca6e0337afde58994e0523d7f31693a834b29f9168e70769c4ade"
+    },
+    {
+      "file": "morning-27.mp3",
+      "phraseId": "morning-27",
+      "topicId": "morning-affectionate-talk",
+      "english": "There's that smile I love!",
+      "duration": 2.125,
+      "sha256": "f5a780b55ccb46ec13ae1e22985f33926c9560e7465510fe061d65ddf38f243e"
+    },
+    {
+      "file": "morning-28.mp3",
+      "phraseId": "morning-28",
+      "topicId": "morning-affectionate-talk",
+      "english": "How about a little wave for Grandma?",
+      "duration": 2.55,
+      "sha256": "628f6603f969e883455caf2360621fe1059c6d52f462453497792264aabddedf"
+    },
+    {
+      "file": "morning-29.mp3",
+      "phraseId": "morning-29",
+      "topicId": "morning-planning",
+      "english": "Shall we go for a walk after breakfast?",
+      "duration": 2.7,
+      "sha256": "de200f6163182e96728caaa110a6e62056fc42616b37c1bece65bacffbd107cf"
+    },
+    {
+      "file": "morning-30.mp3",
+      "phraseId": "morning-30",
+      "topicId": "morning-planning",
+      "english": "Which shoes will you wear?",
+      "duration": 1.875,
+      "sha256": "52889d94b9fca57b44f55a70cdaaeeeb9327bbf4b4f5ff1af36c0744e604ac2a"
+    },
+    {
+      "file": "morning-31.mp3",
+      "phraseId": "morning-31",
+      "topicId": "morning-planning",
+      "english": "Let's pack your bag together.",
+      "duration": 2.2,
+      "sha256": "b7330e58bc17d6c0f9398bd7d1ff5fee9b79718a1767095762ca384eef30c720"
+    },
+    {
+      "file": "morning-32.mp3",
+      "phraseId": "morning-32",
+      "topicId": "morning-planning",
+      "english": "Can I take a snack for our walk?",
+      "duration": 2.35,
+      "sha256": "029af907e93ae994ec4f4712c53207dd01a483aa8827866242e7f6bc5b3a19e7"
+    },
+    {
+      "file": "morning-33.mp3",
+      "phraseId": "morning-33",
+      "topicId": "morning-planning",
+      "english": "Pick a hat to keep your ears warm.",
+      "duration": 2.575,
+      "sha256": "ab83fa3c47bf4ea9ca56ce2ad634bba543a02589b52bc5027b79ca171eb30b33"
+    },
+    {
+      "file": "morning-34.mp3",
+      "phraseId": "morning-34",
+      "topicId": "morning-planning",
+      "english": "We can paint later, when we get home.",
+      "duration": 2.625,
+      "sha256": "8edb7cb6c5e051142f52f49e535f22db6fa4345abb6905c61c3525d7a129d1ae"
+    },
+    {
+      "file": "morning-35.mp3",
+      "phraseId": "morning-35",
+      "topicId": "morning-planning",
+      "english": "Who shall we visit this morning?",
+      "duration": 2.325,
+      "sha256": "d2c198eed668e4ea7ddb518567942456036e21cb3a376be6632e65da17aac94e"
+    },
+    {
+      "file": "morning-36.mp3",
+      "phraseId": "morning-36",
+      "topicId": "morning-planning",
+      "english": "Let's call Grandpa and see if he's home.",
+      "duration": 2.875,
+      "sha256": "5fcd2b57aeb56b36f8804182047d13a482c42baaeadd501b80ad737fa238f459"
+    },
+    {
+      "file": "morning-37.mp3",
+      "phraseId": "morning-37",
+      "topicId": "morning-questions-and-answers",
+      "english": "Are you still sleepy, or shall we get up?",
+      "duration": 2.725,
+      "sha256": "c1d455a0d31c89c5214b29a0e58f1436dc0420c7829042571a3546cab46de1eb"
+    },
+    {
+      "file": "morning-38.mp3",
+      "phraseId": "morning-38",
+      "topicId": "morning-questions-and-answers",
+      "english": "I'm awake, but Teddy is still asleep.",
+      "duration": 2.6,
+      "sha256": "45c91149978bbc17375f9a7588791df5ed5a9e7ad046ca57f1f4a5dc9f41c3f0"
+    },
+    {
+      "file": "morning-39.mp3",
+      "phraseId": "morning-39",
+      "topicId": "morning-questions-and-answers",
+      "english": "Are you hungry this morning?",
+      "duration": 2.15,
+      "sha256": "f62eb65e5f711dc345c6fcb5ba7469ce946f6f20a61d518e7864e58c941e4f29"
+    },
+    {
+      "file": "morning-40.mp3",
+      "phraseId": "morning-40",
+      "topicId": "morning-questions-and-answers",
+      "english": "Yes! What's for breakfast?",
+      "duration": 2.075,
+      "sha256": "0fe6d61771605dfa21930332998929ad6667e7dc5b8ead34be1928af7bc2d4a4"
+    },
+    {
+      "file": "morning-41.mp3",
+      "phraseId": "morning-41",
+      "topicId": "morning-questions-and-answers",
+      "english": "Are you thirsty? Would you like some water?",
+      "duration": 2.925,
+      "sha256": "677e1f71809b70e738e2528d15abb3e1fc83d2855f70f715e8fa8f2473f5ef43"
+    },
+    {
+      "file": "morning-42.mp3",
+      "phraseId": "morning-42",
+      "topicId": "morning-questions-and-answers",
+      "english": "Just a little water, please.",
+      "duration": 2.225,
+      "sha256": "5d97e973edf41c8d6c271f6fa5899177a8bf4d1d2b9f3cdef1fe1469a6df852b"
+    },
+    {
+      "file": "morning-43.mp3",
+      "phraseId": "morning-43",
+      "topicId": "morning-questions-and-answers",
+      "english": "Are you ready to get dressed?",
+      "duration": 2.05,
+      "sha256": "c05133f14582e23ef5cc20be03e23769ace21a873b1a1b1f5814b67844346cff"
+    },
+    {
+      "file": "morning-44.mp3",
+      "phraseId": "morning-44",
+      "topicId": "morning-questions-and-answers",
+      "english": "Almost! Can you help me find my socks?",
+      "duration": 2.825,
+      "sha256": "364f2d405ce46750acebdc620e33dc46fbc049e496397609375707e124bbb34a"
+    },
+    {
+      "file": "morning-45.mp3",
+      "phraseId": "morning-45",
+      "topicId": "morning-breakfast",
+      "english": "What would you like for breakfast?",
+      "duration": 2.15,
+      "sha256": "ce090709d9137ba348ca5ec1f0ccc2d1bb6cdd02f468f52b6a2903e5c0b7a38f"
+    },
+    {
+      "file": "morning-46.mp3",
+      "phraseId": "morning-46",
+      "topicId": "morning-breakfast",
+      "english": "An egg and some toast, please.",
+      "duration": 2.426,
+      "sha256": "334c9ab8fe15eb3340923cebacbe208cc0a05e6162b0480769ed18be3f8ae526"
+    },
+    {
+      "file": "morning-47.mp3",
+      "phraseId": "morning-47",
+      "topicId": "morning-breakfast",
+      "english": "Would you like butter on your toast?",
+      "duration": 2.25,
+      "sha256": "6c3581bfc004fa465fc3ecf72b120dd4c8e6058edb7d851748fa4df278134deb"
+    },
+    {
+      "file": "morning-48.mp3",
+      "phraseId": "morning-48",
+      "topicId": "morning-breakfast",
+      "english": "Here's a bowl for your porridge.",
+      "duration": 2.175,
+      "sha256": "153f5bd38a58a14187348828961ca9f13450f0544a3560e9755e0c63ab0b6314"
+    },
+    {
+      "file": "morning-49.mp3",
+      "phraseId": "morning-49",
+      "topicId": "morning-breakfast",
+      "english": "Can I pour the milk myself?",
+      "duration": 2.25,
+      "sha256": "f2b580d9e74d34a56e5d77df9050aa18cdef6265c9f97b5169e8da473f759e35"
+    },
+    {
+      "file": "morning-50.mp3",
+      "phraseId": "morning-50",
+      "topicId": "morning-breakfast",
+      "english": "Let's stir the porridge together.",
+      "duration": 2.225,
+      "sha256": "af934f291cf65e71a4a3faa894c76bbd7d102f2e3f967e1da520897fbe6604bd"
+    },
+    {
+      "file": "morning-51.mp3",
+      "phraseId": "morning-51",
+      "topicId": "morning-breakfast",
+      "english": "Is it still hot or just warm now?",
+      "duration": 2.7,
+      "sha256": "dcdce12f56c18d8005cdc75672977197dea52bfc8e035ed0679b4355fb37c6bc"
+    },
+    {
+      "file": "morning-52.mp3",
+      "phraseId": "morning-52",
+      "topicId": "morning-breakfast",
+      "english": "It's warm now. I'm ready to eat!",
+      "duration": 2.475,
+      "sha256": "79dba062415f416f897f246bbdccf80891023eb3913c9a57fcb533b0ab67e0c0"
+    }
+  ]
+}

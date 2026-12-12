@@ -1,0 +1,328 @@
+{
+  "voice": "af_heart",
+  "language": "en-US",
+  "speed": 0.95,
+  "format": "mp3",
+  "phrases": [
+    {
+      "file": "bath-1.mp3",
+      "phraseId": "bath-1",
+      "topicId": "bath-water",
+      "english": "Let's take a bath!",
+      "duration": 1.8,
+      "sha256": "bfb1600f51d622120b23fde4c6aaf9dc06bb72f72551b555e87cbe9c6451ca89"
+    },
+    {
+      "file": "bath-2.mp3",
+      "phraseId": "bath-2",
+      "topicId": "bath-water",
+      "english": "Is the water warm?",
+      "duration": 1.9,
+      "sha256": "7f8299344848a564c400541f85e661791a631e7791359a847274bb391bbe6355"
+    },
+    {
+      "file": "bath-3.mp3",
+      "phraseId": "bath-3",
+      "topicId": "bath-washing",
+      "english": "Let's wash your hands.",
+      "duration": 1.975,
+      "sha256": "9aadb93ec467e82fbbf8359711cd9c71551b86ed79cf2424cc29eeecdde323d1"
+    },
+    {
+      "file": "bath-4.mp3",
+      "phraseId": "bath-4",
+      "topicId": "bath-water",
+      "english": "How does the water feel?",
+      "duration": 2.025,
+      "sha256": "a8bc17d88e6f33e0b0a0f9fddf2fb37cad1a138a7e6fdd607b47c1279b775029"
+    },
+    {
+      "file": "bath-5.mp3",
+      "phraseId": "bath-5",
+      "topicId": "bath-water",
+      "english": "It's warm, just right for a bath.",
+      "duration": 2.575,
+      "sha256": "83855aeea3fbd7d419a3740c3d715fe08b38500029d875f335fc71426625bb71"
+    },
+    {
+      "file": "bath-6.mp3",
+      "phraseId": "bath-6",
+      "topicId": "bath-washing",
+      "english": "Rub your hands together.",
+      "duration": 2.0,
+      "sha256": "fcb45f444a689fdd51e942ac109b876b713ccf0c897a6d53a11e0830285a922b"
+    },
+    {
+      "file": "bath-7.mp3",
+      "phraseId": "bath-7",
+      "topicId": "bath-washing",
+      "english": "Now let's rinse off the soap.",
+      "duration": 2.225,
+      "sha256": "a94cf87a283ccd34bc77e3b6663890aa69b31b73b55bf834aba86f3c792b2e8c"
+    },
+    {
+      "file": "bath-8.mp3",
+      "phraseId": "bath-8",
+      "topicId": "bath-bubbles",
+      "english": "Can you blow a bubble?",
+      "duration": 1.85,
+      "sha256": "1529348180849791448edd958a984f31e07f73f80ef0fa7ea207b770804bc5ed"
+    },
+    {
+      "file": "bath-9.mp3",
+      "phraseId": "bath-9",
+      "topicId": "bath-bubbles",
+      "english": "Look at it float! Pop! It's gone.",
+      "duration": 2.6,
+      "sha256": "76850be5ebbade05df0eb869eee98f1264b9eff525309f8a685e86dd586e192c"
+    },
+    {
+      "file": "bath-10.mp3",
+      "phraseId": "bath-10",
+      "topicId": "bath-drying",
+      "english": "Your feet are wet. Here's your towel.",
+      "duration": 2.6,
+      "sha256": "e6fc39376fb7187c26d8f758a6fa2fbe8b4244910c49e82b688189f9b8a3250d"
+    },
+    {
+      "file": "bath-11.mp3",
+      "phraseId": "bath-11",
+      "topicId": "bath-drying",
+      "english": "Let's wrap you up and get you dry.",
+      "duration": 2.4,
+      "sha256": "171c05638d755264d4313aca1b9f25155b515f6075aca06915a233e60218bffc"
+    },
+    {
+      "file": "bath-12.mp3",
+      "phraseId": "bath-12",
+      "topicId": "bath-water",
+      "english": "Can you dip the cup in the water?",
+      "duration": 2.275,
+      "sha256": "827785a4390a7a0b0cbb8fbe4153099fc1ef8adbf37a973a73997406e220c5bc"
+    },
+    {
+      "file": "bath-13.mp3",
+      "phraseId": "bath-13",
+      "topicId": "bath-water",
+      "english": "My cup is full. How about yours?",
+      "duration": 2.75,
+      "sha256": "ef074341030ca7e1ddf2a5dc420f56e776bd01c880d73d829c212482038416ed"
+    },
+    {
+      "file": "bath-14.mp3",
+      "phraseId": "bath-14",
+      "topicId": "bath-water",
+      "english": "Pour the water back into the bath.",
+      "duration": 2.45,
+      "sha256": "413fd2dab4c09ae53f5b8f641a4f2858060b6fc3e2635c49f1f66d095e829507"
+    },
+    {
+      "file": "bath-15.mp3",
+      "phraseId": "bath-15",
+      "topicId": "bath-water",
+      "english": "Look, the cup is empty now!",
+      "duration": 2.275,
+      "sha256": "834707b07241e56d8ac0530ae3b0112c018c458bedd9b1d9fad750a3464288c7"
+    },
+    {
+      "file": "bath-16.mp3",
+      "phraseId": "bath-16",
+      "topicId": "bath-water",
+      "english": "Can you feel that cold drop on your arm?",
+      "duration": 2.725,
+      "sha256": "acac4d6e7dcf3a0678d0220520313d1e71f6cdb579c415a19fcc29eee450b40e"
+    },
+    {
+      "file": "bath-17.mp3",
+      "phraseId": "bath-17",
+      "topicId": "bath-water",
+      "english": "Listen! Can you hear the water running?",
+      "duration": 2.775,
+      "sha256": "8f3c600942da78f0d45bd7e8ee3e7fb6b1650d06561785f69fa1e376429bee13"
+    },
+    {
+      "file": "bath-18.mp3",
+      "phraseId": "bath-18",
+      "topicId": "bath-washing",
+      "english": "Give your thumb a little scrub.",
+      "duration": 2.2,
+      "sha256": "8f3d02a88b8a1fb622e7e89aba495838b85a313d4deeec0ec777261cad2a225b"
+    },
+    {
+      "file": "bath-19.mp3",
+      "phraseId": "bath-19",
+      "topicId": "bath-washing",
+      "english": "Spread your fingers like a star.",
+      "duration": 2.35,
+      "sha256": "7b137b5521d091909b30cd2f3d38f397e830177dd92fa223808c560919053085"
+    },
+    {
+      "file": "bath-20.mp3",
+      "phraseId": "bath-20",
+      "topicId": "bath-washing",
+      "english": "Let's wash between your fingers, too.",
+      "duration": 2.575,
+      "sha256": "6d436d03d4f442d0d1d68ac2a4425efe80dc489953070857f42c3263eed4e589"
+    },
+    {
+      "file": "bath-21.mp3",
+      "phraseId": "bath-21",
+      "topicId": "bath-washing",
+      "english": "Turn your hand over so I can see your palm.",
+      "duration": 3.0,
+      "sha256": "b9e719ba8e794a57d282fd8f8dc8504dac9ae400ad503281ee2bab0681ef7f80"
+    },
+    {
+      "file": "bath-22.mp3",
+      "phraseId": "bath-22",
+      "topicId": "bath-washing",
+      "english": "Are both hands soapy now?",
+      "duration": 2.125,
+      "sha256": "40261d77249151f58e134b2a40b9e5d72f7fa6d5f162464fddb7b2e18c1491b5"
+    },
+    {
+      "file": "bath-23.mp3",
+      "phraseId": "bath-23",
+      "topicId": "bath-washing",
+      "english": "Where did all the soap go?",
+      "duration": 1.875,
+      "sha256": "ee01cc93307c714cef9eb7ee9f5fad73e9c3c92781fcb9131d48585086ba0ba0"
+    },
+    {
+      "file": "bath-24.mp3",
+      "phraseId": "bath-24",
+      "topicId": "bath-washing",
+      "english": "My hands are clean. Let me see yours!",
+      "duration": 3.0,
+      "sha256": "1782b4d7eac86e47828004df34db35d96a4854bd685ec8b6ff642abf8a629806"
+    },
+    {
+      "file": "bath-25.mp3",
+      "phraseId": "bath-25",
+      "topicId": "bath-bubbles",
+      "english": "Look at that big bubble!",
+      "duration": 1.95,
+      "sha256": "8438668b0f2518a6dc39cdcb288adea197092e085fcbd21f6deb5f6858a1130a"
+    },
+    {
+      "file": "bath-26.mp3",
+      "phraseId": "bath-26",
+      "topicId": "bath-bubbles",
+      "english": "Can you find a tiny one?",
+      "duration": 2.1,
+      "sha256": "3dbe534424795b637c68da9e5b98d8e2f05216d7df22cdb56751ac43f01a1a9b"
+    },
+    {
+      "file": "bath-27.mp3",
+      "phraseId": "bath-27",
+      "topicId": "bath-bubbles",
+      "english": "This one is round like a ball.",
+      "duration": 2.325,
+      "sha256": "4a3af03ebb77db8be6545b02bf69ccd092a7e9b79eb32b693b57272765dd1842"
+    },
+    {
+      "file": "bath-28.mp3",
+      "phraseId": "bath-28",
+      "topicId": "bath-bubbles",
+      "english": "There's a bubble on your nose!",
+      "duration": 2.1,
+      "sha256": "916288069e46121d2830197c0e1e8a36f7278e1140139ab2c21fb5c1a8eb37f4"
+    },
+    {
+      "file": "bath-29.mp3",
+      "phraseId": "bath-29",
+      "topicId": "bath-bubbles",
+      "english": "I can see a rainbow in this bubble.",
+      "duration": 2.575,
+      "sha256": "6bd5bb96e5551b1463517f64d075ee0e679125cfcb54268f241c2ce946a1df8c"
+    },
+    {
+      "file": "bath-30.mp3",
+      "phraseId": "bath-30",
+      "topicId": "bath-bubbles",
+      "english": "Let's count the bubbles on your hand.",
+      "duration": 2.426,
+      "sha256": "285ec4fd50f50ab928df8750074304c301b0562c6a2641e1e3007bd19c4ac467"
+    },
+    {
+      "file": "bath-31.mp3",
+      "phraseId": "bath-31",
+      "topicId": "bath-bubbles",
+      "english": "Which bubble will pop first?",
+      "duration": 2.15,
+      "sha256": "0b829797d3cf8ef04a9f627145c25a7f2643997d10961276eab9908096cb702a"
+    },
+    {
+      "file": "bath-32.mp3",
+      "phraseId": "bath-32",
+      "topicId": "bath-bubbles",
+      "english": "Let's give your duck a bubbly hat.",
+      "duration": 2.4,
+      "sha256": "44c0363efea319b7a996695d9e94531e072b54392c570b654e4bd3bf246e1718"
+    },
+    {
+      "file": "bath-33.mp3",
+      "phraseId": "bath-33",
+      "topicId": "bath-drying",
+      "english": "Put your feet on the bath mat.",
+      "duration": 2.2,
+      "sha256": "9696253b646832ae6bfe70976956cc13a08efedd7cd8969868e3a023e23ac1b8"
+    },
+    {
+      "file": "bath-34.mp3",
+      "phraseId": "bath-34",
+      "topicId": "bath-drying",
+      "english": "Which towel feels soft?",
+      "duration": 2.025,
+      "sha256": "bc1af71b6f181cab6435b4f1984165b65c8ec3437434290d209fdb835740d8ee"
+    },
+    {
+      "file": "bath-35.mp3",
+      "phraseId": "bath-35",
+      "topicId": "bath-drying",
+      "english": "Can you dry your toes?",
+      "duration": 1.95,
+      "sha256": "b4153ab021eeb5970015ffe96bfabaff1db3fce58e17b68527d158f07708f177"
+    },
+    {
+      "file": "bath-36.mp3",
+      "phraseId": "bath-36",
+      "topicId": "bath-drying",
+      "english": "Your hair is still dripping!",
+      "duration": 2.075,
+      "sha256": "1be09ceec3771d7f95f1529eee9ccf587ae87ae2bc5abd0102ad59c47d70e204"
+    },
+    {
+      "file": "bath-37.mp3",
+      "phraseId": "bath-37",
+      "topicId": "bath-drying",
+      "english": "Shall I pat your hair dry?",
+      "duration": 2.05,
+      "sha256": "7a8727a43cfb2e3f7e9d7f9eb8d0a7097cc444e8e0fdb59bfd77448e5465e131"
+    },
+    {
+      "file": "bath-38.mp3",
+      "phraseId": "bath-38",
+      "topicId": "bath-drying",
+      "english": "Here's your bathrobe. One arm in!",
+      "duration": 2.7,
+      "sha256": "05d9ad8b30e3feaca729d1dec0b65efc7b3de0f6e251d9c399539c2429bc29f1"
+    },
+    {
+      "file": "bath-39.mp3",
+      "phraseId": "bath-39",
+      "topicId": "bath-drying",
+      "english": "Your slippers are right by the door.",
+      "duration": 2.4,
+      "sha256": "89c2c1ed16cca6395f8d9516777ca6b87df0b7d022e95c0bb81c1fda59302472"
+    },
+    {
+      "file": "bath-40.mp3",
+      "phraseId": "bath-40",
+      "topicId": "bath-drying",
+      "english": "Shall we hang the wet towel here?",
+      "duration": 2.275,
+      "sha256": "df468c41c8e1d19131548681e630927763d62f4f35e074abb1085f0c93ff132e"
+    }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "voice": "af_heart",
+  "language": "en-US",
+  "speed": 0.95,
+  "format": "mp3",
+  "phrases": [
+    {
+      "file": "meal-1.mp3",
+      "phraseId": "meal-1",
+      "topicId": "meal-table",
+      "english": "Time to eat!",
+      "duration": 1.65,
+      "sha256": "f101f9615a3a57b2d622c3f7a553eb4744392e4a71f37f380ee2e00bc3dc6864"
+    },
+    {
+      "file": "meal-2.mp3",
+      "phraseId": "meal-2",
+      "topicId": "meal-tastes",
+      "english": "Yummy, yummy!",
+      "duration": 1.75,
+      "sha256": "47439c5253ad0148650669fc75c4e0fb7f50144a9212889acbea55e76d0cf571"
+    },
+    {
+      "file": "meal-3.mp3",
+      "phraseId": "meal-3",
+      "topicId": "meal-tastes",
+      "english": "Let's eat your veggies.",
+      "duration": 1.9,
+      "sha256": "50812fc757875088344092d9816f310d9a92e0e77e9f486d178d9203d8f19aae"
+    },
+    {
+      "file": "meal-4.mp3",
+      "phraseId": "meal-4",
+      "topicId": "meal-drinks",
+      "english": "Drink some water.",
+      "duration": 1.725,
+      "sha256": "2863b29e7f3a8e70cca817b432b52e6256555a77a6fcbec97d96dc3d26ff7537"
+    },
+    {
+      "file": "meal-5.mp3",
+      "phraseId": "meal-5",
+      "topicId": "meal-finished",
+      "english": "All done! Let's wipe your mouth.",
+      "duration": 2.275,
+      "sha256": "82f86d479d3a9f520d06f40ba7c9fca0ac3e41a592e0dcf27cb098128a5a9cec"
+    },
+    {
+      "file": "meal-6.mp3",
+      "phraseId": "meal-6",
+      "topicId": "meal-table",
+      "english": "Can you put a plate on the table?",
+      "duration": 2.225,
+      "sha256": "453569a421a2f73d17a6171f954f0c9b15afc1b9ab8951db6d873192d35e8ebe"
+    },
+    {
+      "file": "meal-7.mp3",
+      "phraseId": "meal-7",
+      "topicId": "meal-table",
+      "english": "Here's your fork and a bowl of peas.",
+      "duration": 2.525,
+      "sha256": "6ed0c6d303edf2fc115945251503a6bbb486e6ee8c1fc4f6b7fc158a2db74a29"
+    },
+    {
+      "file": "meal-8.mp3",
+      "phraseId": "meal-8",
+      "topicId": "meal-tastes",
+      "english": "What does the carrot taste like?",
+      "duration": 2.225,
+      "sha256": "148ce738f952c1adb78e417946bda700c32c0bc2274ff8ebe6715ebf7cd8c2b1"
+    },
+    {
+      "file": "meal-9.mp3",
+      "phraseId": "meal-9",
+      "topicId": "meal-tastes",
+      "english": "It's sweet and crunchy. The peas are sweet too.",
+      "duration": 3.45,
+      "sha256": "b7f905f02d3a11e9b8f19fc1cd9d5eee2749b8d154f391be041cae64a13c512f"
+    },
+    {
+      "file": "meal-10.mp3",
+      "phraseId": "meal-10",
+      "topicId": "meal-drinks",
+      "english": "Are you thirsty? I'll pour some water into your cup.",
+      "duration": 3.35,
+      "sha256": "c0a03947f8d9b9c1282a7c9fa6bda32ecd009fa20ed34ea78a5275ea5ffac2d3"
+    },
+    {
+      "file": "meal-11.mp3",
+      "phraseId": "meal-11",
+      "topicId": "meal-drinks",
+      "english": "Take a little sip.",
+      "duration": 1.675,
+      "sha256": "c14961633f0b02e7850a0a9d329cb448d7d2eebf1edd6c3f100febb5ab448f83"
+    },
+    {
+      "file": "meal-12.mp3",
+      "phraseId": "meal-12",
+      "topicId": "meal-finished",
+      "english": "Would you like some more?",
+      "duration": 1.8,
+      "sha256": "1873bd0d8951dd03e881cb522a7a94cfd2dc63ad37adcb3a3d25c310f0e7a545"
+    },
+    {
+      "file": "meal-13.mp3",
+      "phraseId": "meal-13",
+      "topicId": "meal-finished",
+      "english": "No, thank you. I'm full.",
+      "duration": 2.2,
+      "sha256": "5834defbf0b243d911fee1dc2092bcfceedf29217e0257004cb0ff98b7677de3"
+    },
+    {
+      "file": "meal-14.mp3",
+      "phraseId": "meal-14",
+      "topicId": "meal-finished",
+      "english": "Here's a napkin to wipe your mouth.",
+      "duration": 2.426,
+      "sha256": "f206cbdf391488f1dfbbc40e05c940be28db3dca666ff96b83a54021532f64a2"
+    },
+    {
+      "file": "meal-15.mp3",
+      "phraseId": "meal-15",
+      "topicId": "meal-table",
+      "english": "Let's set the table together.",
+      "duration": 2.2,
+      "sha256": "37905c3ba2c597557314aae1fde0a1cd9bd5509af63872aa7e66411ddac7cea8"
+    },
+    {
+      "file": "meal-16.mp3",
+      "phraseId": "meal-16",
+      "topicId": "meal-table",
+      "english": "I need a spoon for my soup.",
+      "duration": 2.25,
+      "sha256": "3bbed3d71a12f6c40b6b98e5656bc7663f83beac94fdcad6e8e7b346c3cc7aa7"
+    },
+    {
+      "file": "meal-17.mp3",
+      "phraseId": "meal-17",
+      "topicId": "meal-table",
+      "english": "Can you pass the eggs, please?",
+      "duration": 2.25,
+      "sha256": "ee410a2edbb9844dc8fcebd7e79c6c08fd76e3ce31c6ee6b6b1e0f298418ec39"
+    },
+    {
+      "file": "meal-18.mp3",
+      "phraseId": "meal-18",
+      "topicId": "meal-table",
+      "english": "Your chair is next to mine.",
+      "duration": 2.125,
+      "sha256": "ca207790fbb89c3f23f6b6318cacf7fdaf27e2709b6867029beac3423b144eaa"
+    },
+    {
+      "file": "meal-19.mp3",
+      "phraseId": "meal-19",
+      "topicId": "meal-table",
+      "english": "Can you find the little blue cup?",
+      "duration": 2.25,
+      "sha256": "20546b1b5a8e146135017460f945e3ad27e5daef9c8b2e1ffe8db92ab1ca70f3"
+    },
+    {
+      "file": "meal-20.mp3",
+      "phraseId": "meal-20",
+      "topicId": "meal-table",
+      "english": "This bowl is for your salad.",
+      "duration": 2.2,
+      "sha256": "e7f9804f8cd0a0d566dc93dccb6a00bf21f07a5436b067b4b958b6e91c1d5e53"
+    },
+    {
+      "file": "meal-21.mp3",
+      "phraseId": "meal-21",
+      "topicId": "meal-table",
+      "english": "Shall we put the fruit in the middle?",
+      "duration": 2.125,
+      "sha256": "3a0bf449da712599233560e5e55611334852d821b7244c484c59e72332949398"
+    },
+    {
+      "file": "meal-22.mp3",
+      "phraseId": "meal-22",
+      "topicId": "meal-tastes",
+      "english": "This lemon is sour!",
+      "duration": 1.875,
+      "sha256": "a958d3f47765158002e0bdde8fb492d99a7b49eba677caedba9297832c7ee47e"
+    },
+    {
+      "file": "meal-23.mp3",
+      "phraseId": "meal-23",
+      "topicId": "meal-tastes",
+      "english": "The banana is soft. Want a bite?",
+      "duration": 2.725,
+      "sha256": "c1e787f6d7dd33295e912aaf5045d75d7a03f58c4f6b54c73d3c469029ea60a4"
+    },
+    {
+      "file": "meal-24.mp3",
+      "phraseId": "meal-24",
+      "topicId": "meal-tastes",
+      "english": "Is the soup too salty?",
+      "duration": 2.075,
+      "sha256": "3c0cecfd73c27e4e4f1276e942fbacef4224e089d27b0d3dc5973e51b34e4de9"
+    },
+    {
+      "file": "meal-25.mp3",
+      "phraseId": "meal-25",
+      "topicId": "meal-tastes",
+      "english": "Smell the apple before you try it.",
+      "duration": 2.426,
+      "sha256": "e742f5f228cf85fa0aa990ee9ecdb064be3feb726971c528367d48fc66770a32"
+    },
+    {
+      "file": "meal-26.mp3",
+      "phraseId": "meal-26",
+      "topicId": "meal-tastes",
+      "english": "Which do you like better, the apple or the pear?",
+      "duration": 2.95,
+      "sha256": "a61891146e7a8b81627bd64ce638a5d1bf3acb4c93a5d7da9c68bbe5945e0b01"
+    },
+    {
+      "file": "meal-27.mp3",
+      "phraseId": "meal-27",
+      "topicId": "meal-tastes",
+      "english": "I like how juicy this pear is.",
+      "duration": 2.325,
+      "sha256": "0e184f61044c81b51c045b23dd724188cea3d8dac5360b770c15a5b9cc22c757"
+    },
+    {
+      "file": "meal-28.mp3",
+      "phraseId": "meal-28",
+      "topicId": "meal-drinks",
+      "english": "Would you like milk or water?",
+      "duration": 2.2,
+      "sha256": "611521dea3444132ee5e288859a8ae9b3ad8de5a0383f7c7b7491f520d642572"
+    },
+    {
+      "file": "meal-29.mp3",
+      "phraseId": "meal-29",
+      "topicId": "meal-drinks",
+      "english": "Can I have my water bottle, please?",
+      "duration": 2.6,
+      "sha256": "3eefe145496404c2e088a8e784b4c49951ffeb9265bb6341cb3d0cc210134741"
+    },
+    {
+      "file": "meal-30.mp3",
+      "phraseId": "meal-30",
+      "topicId": "meal-drinks",
+      "english": "Do you want a straw for your milk?",
+      "duration": 2.125,
+      "sha256": "369f886e06e4a9d03858b03c495e759563aad6bd8aa04738fc50ed2211a3801d"
+    },
+    {
+      "file": "meal-31.mp3",
+      "phraseId": "meal-31",
+      "topicId": "meal-drinks",
+      "english": "Hold the cup with both hands.",
+      "duration": 2.3,
+      "sha256": "8c773bde2defbacc0a4b6f136a0bc6c26e24866b9c7cbf422f097d75d1e73820"
+    },
+    {
+      "file": "meal-32.mp3",
+      "phraseId": "meal-32",
+      "topicId": "meal-drinks",
+      "english": "Let me know when your cup is full.",
+      "duration": 2.2,
+      "sha256": "b30e737b532333b8502565eeb10764eb8e99dc3c9f4d1dd921293cca11cf3ee1"
+    },
+    {
+      "file": "meal-33.mp3",
+      "phraseId": "meal-33",
+      "topicId": "meal-drinks",
+      "english": "My cup is empty. Can I have some more?",
+      "duration": 2.95,
+      "sha256": "190b3637f819a01df6c9b89229dc2d9314f13a734482303952f323d9de5d874d"
+    },
+    {
+      "file": "meal-34.mp3",
+      "phraseId": "meal-34",
+      "topicId": "meal-drinks",
+      "english": "Some water spilled. Let's get a towel.",
+      "duration": 3.1,
+      "sha256": "93fef2b3a0bafa26fd1a150d95b81f0c988b86c4678aa0ee0dc72e8538c95691"
+    },
+    {
+      "file": "meal-35.mp3",
+      "phraseId": "meal-35",
+      "topicId": "meal-finished",
+      "english": "Let's save the rest for later.",
+      "duration": 2.25,
+      "sha256": "0fcb3fcf227c5a4c12a31d39addef2716f6cdf55dde693322d87c6a4609066ca"
+    },
+    {
+      "file": "meal-36.mp3",
+      "phraseId": "meal-36",
+      "topicId": "meal-finished",
+      "english": "Can I help clear the table?",
+      "duration": 2.05,
+      "sha256": "f70e58b4b9377f3725ca5d2dfff142f385cc03bef67a89d3fd812fc428051ad2"
+    },
+    {
+      "file": "meal-37.mp3",
+      "phraseId": "meal-37",
+      "topicId": "meal-finished",
+      "english": "Put your spoon in the sink.",
+      "duration": 1.975,
+      "sha256": "2bf4d4723bec8d817a50c677301aef94aa9c00f2b459f98217d541930c124729"
+    },
+    {
+      "file": "meal-38.mp3",
+      "phraseId": "meal-38",
+      "topicId": "meal-finished",
+      "english": "Look at the crumbs by your plate.",
+      "duration": 2.225,
+      "sha256": "07ad1b26842d6a7a80be987d29b585e78eb24b42b0aa5dea5ed1ae080b3d4c0e"
+    },
+    {
+      "file": "meal-39.mp3",
+      "phraseId": "meal-39",
+      "topicId": "meal-finished",
+      "english": "Here's a cloth to wipe the table.",
+      "duration": 2.4,
+      "sha256": "348baff9e7bf9dd55334beb850dd8c06545d2a974f23cbb765a502ffb7d7eb71"
+    },
+    {
+      "file": "meal-40.mp3",
+      "phraseId": "meal-40",
+      "topicId": "meal-finished",
+      "english": "Thank you for lunch! I loved the fish.",
+      "duration": 2.7,
+      "sha256": "7cbc17ac1ab93948c0676bc440fb201e53a765413673b280599bb2c81288a714"
+    }
+  ]
+}

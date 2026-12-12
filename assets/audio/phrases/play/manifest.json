@@ -1,0 +1,328 @@
+{
+  "voice": "af_heart",
+  "language": "en-US",
+  "speed": 0.95,
+  "format": "mp3",
+  "phrases": [
+    {
+      "file": "play-1.mp3",
+      "phraseId": "play-1",
+      "topicId": "play-blocks",
+      "english": "Let's play together!",
+      "duration": 1.85,
+      "sha256": "2d8fba0d591e25a7056307ea98705132c99137b870381724fcbe4fc6e5f7850a"
+    },
+    {
+      "file": "play-2.mp3",
+      "phraseId": "play-2",
+      "topicId": "play-blocks",
+      "english": "What should we build with blocks?",
+      "duration": 2.15,
+      "sha256": "98e274cc56c56362a36119ad49cf4bcf3e5b338aca5c05a2446edcd04ddf4a20"
+    },
+    {
+      "file": "play-3.mp3",
+      "phraseId": "play-3",
+      "topicId": "play-park",
+      "english": "Let's go to the park.",
+      "duration": 1.85,
+      "sha256": "2ffd8ab4324562b7b9447e71b2103a4af3ec3f180ea107dd4b59b1f9b691dd5d"
+    },
+    {
+      "file": "play-4.mp3",
+      "phraseId": "play-4",
+      "topicId": "play-tidying",
+      "english": "Time to clean up the toys.",
+      "duration": 2.175,
+      "sha256": "daf15984c4fcbe4f0b897092b69bee9b0f86df8a41dd32ff67a744bcdaf91087"
+    },
+    {
+      "file": "play-5.mp3",
+      "phraseId": "play-5",
+      "topicId": "play-ball",
+      "english": "You are so good at this!",
+      "duration": 1.875,
+      "sha256": "24a21b8bfe92f128926b7252cf3c3e734ffc427442d00fee279eb3340deda418"
+    },
+    {
+      "file": "play-6.mp3",
+      "phraseId": "play-6",
+      "topicId": "play-blocks",
+      "english": "Let's stack the blocks.",
+      "duration": 1.95,
+      "sha256": "c95d10b795ad5566daa3c8a9f80d4a250408532e091929f68e603357df9dc7df"
+    },
+    {
+      "file": "play-7.mp3",
+      "phraseId": "play-7",
+      "topicId": "play-blocks",
+      "english": "Look how tall our tower is!",
+      "duration": 2.15,
+      "sha256": "54d451d9b57bf917945a4ed543dff8c29e398ad21d2c4d357ac4de784f1ea948"
+    },
+    {
+      "file": "play-8.mp3",
+      "phraseId": "play-8",
+      "topicId": "play-ball",
+      "english": "Roll the ball to me. I'll catch it.",
+      "duration": 2.525,
+      "sha256": "d6f746bfd41f50545883dd5ee86ca7b92db18c7c0fea398af945af4fdae46ff2"
+    },
+    {
+      "file": "play-9.mp3",
+      "phraseId": "play-9",
+      "topicId": "play-ball",
+      "english": "Your turn! Here it comes.",
+      "duration": 2.025,
+      "sha256": "c707d1a51e9d859293121de60e53674c34d57202cf44ee1bb7814e0feb40fd39"
+    },
+    {
+      "file": "play-10.mp3",
+      "phraseId": "play-10",
+      "topicId": "play-park",
+      "english": "The swing or the slide?",
+      "duration": 1.925,
+      "sha256": "3958832ac9363314c2e0fb7ef1b224e7b4fdc5472f39cb8734dff20bbf3b5aa0"
+    },
+    {
+      "file": "play-11.mp3",
+      "phraseId": "play-11",
+      "topicId": "play-park",
+      "english": "The slide! Can we go again?",
+      "duration": 2.325,
+      "sha256": "0aea4ec139234736423d3623bd34e8adddefbb4d79dfeab0cb6834a791de362a"
+    },
+    {
+      "file": "play-12.mp3",
+      "phraseId": "play-12",
+      "topicId": "play-tidying",
+      "english": "Let's put away the toys. Where does the train go?",
+      "duration": 3.425,
+      "sha256": "72e5725730f817e3cf1630d353f155d1dad3b9871e1212376cbfdd08d1199c33"
+    },
+    {
+      "file": "play-13.mp3",
+      "phraseId": "play-13",
+      "topicId": "play-tidying",
+      "english": "Inside the box!",
+      "duration": 1.85,
+      "sha256": "8cbed602a2b950ab15312099f0cb8acf86fade0bbc7ee5d6ba7f53a3b91f0ea5"
+    },
+    {
+      "file": "play-14.mp3",
+      "phraseId": "play-14",
+      "topicId": "play-blocks",
+      "english": "Let's build a bridge for your train.",
+      "duration": 2.375,
+      "sha256": "629e1c72824a6ccf1a5dd7e677e4852dfec07e80eb7ad86763795dafa6aac798"
+    },
+    {
+      "file": "play-15.mp3",
+      "phraseId": "play-15",
+      "topicId": "play-blocks",
+      "english": "Can the train fit under the bridge?",
+      "duration": 2.325,
+      "sha256": "388bdaef0e2863d8b67dce116fa828acaccc969353ba5e3cd56ed61ccc230f30"
+    },
+    {
+      "file": "play-16.mp3",
+      "phraseId": "play-16",
+      "topicId": "play-blocks",
+      "english": "I need a roof for my house.",
+      "duration": 2.2,
+      "sha256": "7c1bda8ac03f99e65857e984186afb799ad5851e4496505f4fa1772e8f8afbd4"
+    },
+    {
+      "file": "play-17.mp3",
+      "phraseId": "play-17",
+      "topicId": "play-blocks",
+      "english": "Leave a gap for the door.",
+      "duration": 1.95,
+      "sha256": "dbe057fc8e340214dc009c3e58888b9da7a87342e44bb9afff6107a296efca0f"
+    },
+    {
+      "file": "play-18.mp3",
+      "phraseId": "play-18",
+      "topicId": "play-blocks",
+      "english": "Ready to knock it down?",
+      "duration": 2.0,
+      "sha256": "525943a14d3c8bae076733663beaf8e0d07709fe703788cbab87510f3eb350b5"
+    },
+    {
+      "file": "play-19.mp3",
+      "phraseId": "play-19",
+      "topicId": "play-blocks",
+      "english": "Let's build a garage next.",
+      "duration": 2.25,
+      "sha256": "24f84b16564f1a19ed217acf561d9254667ba96f9a9fb1aca76f4f757d9022fb"
+    },
+    {
+      "file": "play-20.mp3",
+      "phraseId": "play-20",
+      "topicId": "play-ball",
+      "english": "Give the ball a little kick.",
+      "duration": 2.05,
+      "sha256": "e4c04f0af0f7ac9163464ab206d7141e98096678f5b51709c7d8ad6b701c490c"
+    },
+    {
+      "file": "play-21.mp3",
+      "phraseId": "play-21",
+      "topicId": "play-ball",
+      "english": "Can you bounce it twice?",
+      "duration": 1.975,
+      "sha256": "823d8ddf22b0c10f926d4993f128358e4ece62d960bd26f90b30825998a44d35"
+    },
+    {
+      "file": "play-22.mp3",
+      "phraseId": "play-22",
+      "topicId": "play-ball",
+      "english": "Throw it up in the air!",
+      "duration": 1.826,
+      "sha256": "4f2bb945943c897d7f225ab233d8cf2dd30d43746c171794b96be5103fdcbce5"
+    },
+    {
+      "file": "play-23.mp3",
+      "phraseId": "play-23",
+      "topicId": "play-ball",
+      "english": "Look, it landed in the basket!",
+      "duration": 2.426,
+      "sha256": "ff8e99d2bd2787f7df6d89aff91c2e3726f14af8010530999bb982a688fdf50e"
+    },
+    {
+      "file": "play-24.mp3",
+      "phraseId": "play-24",
+      "topicId": "play-ball",
+      "english": "I can roll it through your legs.",
+      "duration": 2.25,
+      "sha256": "01103c3d7669744aa355c226351007c1081eb37c4cf8b3c852657eae0ebaf923"
+    },
+    {
+      "file": "play-25.mp3",
+      "phraseId": "play-25",
+      "topicId": "play-ball",
+      "english": "Come a little closer. I'll pass you the ball.",
+      "duration": 2.875,
+      "sha256": "943ea04cac142849bb6a12489cd94fc55b4c08fc02f83af2c72e7880fc2924bc"
+    },
+    {
+      "file": "play-26.mp3",
+      "phraseId": "play-26",
+      "topicId": "play-ball",
+      "english": "Can you aim for the big box?",
+      "duration": 2.2,
+      "sha256": "777698f4579210a82f2991ee7c107db05ca656f8778aea5883cf7ee0a8e66e8f"
+    },
+    {
+      "file": "play-27.mp3",
+      "phraseId": "play-27",
+      "topicId": "play-park",
+      "english": "Look at the paw prints in the sand.",
+      "duration": 2.35,
+      "sha256": "1bc4a7920cc5c86390132efec0df971c788e125e8e80e4fa21fe0972c3d59718"
+    },
+    {
+      "file": "play-28.mp3",
+      "phraseId": "play-28",
+      "topicId": "play-park",
+      "english": "There's a ladybug on that leaf.",
+      "duration": 2.3,
+      "sha256": "7107eabfc4d9ef6457fa2818ef89077f4c47f86c931538f37e504d70dfae842b"
+    },
+    {
+      "file": "play-29.mp3",
+      "phraseId": "play-29",
+      "topicId": "play-park",
+      "english": "Can you spot a yellow flower?",
+      "duration": 2.25,
+      "sha256": "58b3a7f010bd29f85a3217eabc3742d9aa965f7e55de12bb4f15dede5eb78267"
+    },
+    {
+      "file": "play-30.mp3",
+      "phraseId": "play-30",
+      "topicId": "play-park",
+      "english": "Let's dig a hole together.",
+      "duration": 2.1,
+      "sha256": "b93550320eb457612697993d15c34235711344d1e551727a0b0c85edc7ec9457"
+    },
+    {
+      "file": "play-31.mp3",
+      "phraseId": "play-31",
+      "topicId": "play-park",
+      "english": "Can you climb up the steps?",
+      "duration": 1.925,
+      "sha256": "dfed401c350c8a99b92f480c986a54fa9284e2e938bb24242025a584442a58c4"
+    },
+    {
+      "file": "play-32.mp3",
+      "phraseId": "play-32",
+      "topicId": "play-park",
+      "english": "I'll wait for you at the bottom of the slide.",
+      "duration": 2.75,
+      "sha256": "1a09cb9a93ce64859a81aef0cf2fd7ed65744bf015b39b2aefdbd0039299c1ee"
+    },
+    {
+      "file": "play-33.mp3",
+      "phraseId": "play-33",
+      "topicId": "play-park",
+      "english": "Let's sit on the bench for a minute.",
+      "duration": 2.225,
+      "sha256": "042f3ab801b080f53101cba09d01fa4a85997f8649a0ddb8dfc7986ebffd29f2"
+    },
+    {
+      "file": "play-34.mp3",
+      "phraseId": "play-34",
+      "topicId": "play-tidying",
+      "english": "Let's pick up the cars first.",
+      "duration": 2.2,
+      "sha256": "ad6d62c94bc1d1231c6e5d7a54820787a7c070d6befc307b65906b8e0e0fd11c"
+    },
+    {
+      "file": "play-35.mp3",
+      "phraseId": "play-35",
+      "topicId": "play-tidying",
+      "english": "Park the bus next to the cars.",
+      "duration": 2.426,
+      "sha256": "921b3718b89ebcfcc540f3cb1961178c91d8778cd4c64715501df2a4fc959be6"
+    },
+    {
+      "file": "play-36.mp3",
+      "phraseId": "play-36",
+      "topicId": "play-tidying",
+      "english": "Where does this puzzle go?",
+      "duration": 1.9,
+      "sha256": "f44d619c6c2f9665db369279bec5a2174b5b88a25c1438858e524da4379bcb83"
+    },
+    {
+      "file": "play-37.mp3",
+      "phraseId": "play-37",
+      "topicId": "play-tidying",
+      "english": "The shelf has room for your books.",
+      "duration": 2.275,
+      "sha256": "b745e40c983da9b920a85f7d28d33d991a53159ff2e412feebf5414470e81546"
+    },
+    {
+      "file": "play-38.mp3",
+      "phraseId": "play-38",
+      "topicId": "play-tidying",
+      "english": "I found the missing piece!",
+      "duration": 2.0,
+      "sha256": "ee4a4708b3369065e0ec10245a54709493394a7c5f63222b97ca597422f5cc7c"
+    },
+    {
+      "file": "play-39.mp3",
+      "phraseId": "play-39",
+      "topicId": "play-tidying",
+      "english": "Put the lid on the box.",
+      "duration": 1.9,
+      "sha256": "e385b11bfaa48ef637a1cc85e8699f339e078e5cef4f6acb49800a6b51aa8068"
+    },
+    {
+      "file": "play-40.mp3",
+      "phraseId": "play-40",
+      "topicId": "play-tidying",
+      "english": "Look, the floor is clear!",
+      "duration": 1.975,
+      "sha256": "2ee781df83bb97cb5ee43b01cb23bffff59f702782377b8490a1982cce7420dc"
+    }
+  ]
+}
