@@ -7,7 +7,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Let's take a bath!",
     russian: "Давай купаться!",
-    isFeatured: true,
+    audioKey: "bath/bath-1.mp3",
   },
   {
     id: "bath-2",
@@ -15,6 +15,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Is the water warm?",
     russian: "Водичка тёплая?",
+    audioKey: "bath/bath-2.mp3",
   },
   {
     id: "bath-3",
@@ -22,6 +23,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Let's wash your hands.",
     russian: "Давай помоем ручки.",
+    audioKey: "bath/bath-3.mp3",
   },
   {
     id: "bath-4",
@@ -29,6 +31,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "How does the water feel?",
     russian: "Какая вода на ощупь?",
+    audioKey: "bath/bath-4.mp3",
   },
   {
     id: "bath-5",
@@ -36,6 +39,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "It's warm, just right for a bath.",
     russian: "Тёплая, в самый раз для купания.",
+    audioKey: "bath/bath-5.mp3",
   },
   {
     id: "bath-6",
@@ -43,6 +47,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Rub your hands together.",
     russian: "Потри ладошки друг о друга.",
+    audioKey: "bath/bath-6.mp3",
   },
   {
     id: "bath-7",
@@ -50,6 +55,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Now let's rinse off the soap.",
     russian: "А теперь давай смоем мыло.",
+    audioKey: "bath/bath-7.mp3",
   },
   {
     id: "bath-8",
@@ -57,6 +63,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Can you blow a bubble?",
     russian: "Можешь выдуть пузырёк?",
+    audioKey: "bath/bath-8.mp3",
   },
   {
     id: "bath-9",
@@ -64,6 +71,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Look at it float! Pop! It's gone.",
     russian: "Смотри, как он плывёт! Лопнул! Больше нет.",
+    audioKey: "bath/bath-9.mp3",
   },
   {
     id: "bath-10",
@@ -71,6 +79,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Your feet are wet. Here's your towel.",
     russian: "У тебя мокрые ножки. Вот твоё полотенце.",
+    audioKey: "bath/bath-10.mp3",
   },
   {
     id: "bath-11",
@@ -78,6 +87,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Let's wrap you up and get you dry.",
     russian: "Давай укутаем тебя и вытрем насухо.",
+    audioKey: "bath/bath-11.mp3",
   },
   {
     id: "bath-12",
@@ -85,6 +95,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Can you dip the cup in the water?",
     russian: "Можешь опустить стаканчик в воду?",
+    audioKey: "bath/bath-12.mp3",
   },
   {
     id: "bath-13",
@@ -92,6 +103,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "My cup is full. How about yours?",
     russian: "Мой стаканчик полный. А твой?",
+    audioKey: "bath/bath-13.mp3",
   },
   {
     id: "bath-14",
@@ -99,6 +111,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Pour the water back into the bath.",
     russian: "Вылей воду обратно в ванну.",
+    audioKey: "bath/bath-14.mp3",
   },
   {
     id: "bath-15",
@@ -106,6 +119,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Look, the cup is empty now!",
     russian: "Смотри, теперь стаканчик пустой!",
+    audioKey: "bath/bath-15.mp3",
   },
   {
     id: "bath-16",
@@ -113,6 +127,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Can you feel that cold drop on your arm?",
     russian: "Чувствуешь холодную капельку на руке?",
+    audioKey: "bath/bath-16.mp3",
   },
   {
     id: "bath-17",
@@ -120,6 +135,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-water",
     english: "Listen! Can you hear the water running?",
     russian: "Послушай! Слышишь, как течёт вода?",
+    audioKey: "bath/bath-17.mp3",
   },
   {
     id: "bath-18",
@@ -127,6 +143,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Give your thumb a little scrub.",
     russian: "Потри большой пальчик.",
+    audioKey: "bath/bath-18.mp3",
   },
   {
     id: "bath-19",
@@ -134,6 +151,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Spread your fingers like a star.",
     russian: "Растопырь пальчики звёздочкой.",
+    audioKey: "bath/bath-19.mp3",
   },
   {
     id: "bath-20",
@@ -141,6 +159,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Let's wash between your fingers, too.",
     russian: "Давай помоем и между пальчиками.",
+    audioKey: "bath/bath-20.mp3",
   },
   {
     id: "bath-21",
@@ -148,6 +167,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Turn your hand over so I can see your palm.",
     russian: "Поверни ручку и покажи мне ладошку.",
+    audioKey: "bath/bath-21.mp3",
   },
   {
     id: "bath-22",
@@ -155,6 +175,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Are both hands soapy now?",
     russian: "Обе ручки уже в мыле?",
+    audioKey: "bath/bath-22.mp3",
   },
   {
     id: "bath-23",
@@ -162,6 +183,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "Where did all the soap go?",
     russian: "Куда делось всё мыло?",
+    audioKey: "bath/bath-23.mp3",
   },
   {
     id: "bath-24",
@@ -169,6 +191,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-washing",
     english: "My hands are clean. Let me see yours!",
     russian: "У меня ручки чистые. Покажи свои!",
+    audioKey: "bath/bath-24.mp3",
   },
   {
     id: "bath-25",
@@ -176,6 +199,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Look at that big bubble!",
     russian: "Посмотри, какой большой пузырь!",
+    audioKey: "bath/bath-25.mp3",
   },
   {
     id: "bath-26",
@@ -183,6 +207,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Can you find a tiny one?",
     russian: "Найдёшь крошечный пузырёк?",
+    audioKey: "bath/bath-26.mp3",
   },
   {
     id: "bath-27",
@@ -190,6 +215,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "This one is round like a ball.",
     russian: "Этот пузырь круглый, как мяч.",
+    audioKey: "bath/bath-27.mp3",
   },
   {
     id: "bath-28",
@@ -197,6 +223,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "There's a bubble on your nose!",
     russian: "У тебя на носу пузырёк!",
+    audioKey: "bath/bath-28.mp3",
   },
   {
     id: "bath-29",
@@ -204,6 +231,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "I can see a rainbow in this bubble.",
     russian: "Я вижу радугу в этом пузыре.",
+    audioKey: "bath/bath-29.mp3",
   },
   {
     id: "bath-30",
@@ -211,6 +239,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Let's count the bubbles on your hand.",
     russian: "Давай посчитаем пузырьки у тебя на руке.",
+    audioKey: "bath/bath-30.mp3",
   },
   {
     id: "bath-31",
@@ -218,6 +247,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Which bubble will pop first?",
     russian: "Какой пузырь лопнет первым?",
+    audioKey: "bath/bath-31.mp3",
   },
   {
     id: "bath-32",
@@ -225,6 +255,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-bubbles",
     english: "Let's give your duck a bubbly hat.",
     russian: "Давай сделаем твоей уточке шапку из пены.",
+    audioKey: "bath/bath-32.mp3",
   },
   {
     id: "bath-33",
@@ -232,6 +263,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Put your feet on the bath mat.",
     russian: "Поставь ножки на коврик у ванны.",
+    audioKey: "bath/bath-33.mp3",
   },
   {
     id: "bath-34",
@@ -239,6 +271,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Which towel feels soft?",
     russian: "Какое полотенце мягкое на ощупь?",
+    audioKey: "bath/bath-34.mp3",
   },
   {
     id: "bath-35",
@@ -246,6 +279,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Can you dry your toes?",
     russian: "Можешь вытереть пальчики на ногах?",
+    audioKey: "bath/bath-35.mp3",
   },
   {
     id: "bath-36",
@@ -253,6 +287,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Your hair is still dripping!",
     russian: "С волос всё ещё капает вода!",
+    audioKey: "bath/bath-36.mp3",
   },
   {
     id: "bath-37",
@@ -260,6 +295,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Shall I pat your hair dry?",
     russian: "Хочешь, я промокну тебе волосы полотенцем?",
+    audioKey: "bath/bath-37.mp3",
   },
   {
     id: "bath-38",
@@ -267,6 +303,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Here's your bathrobe. One arm in!",
     russian: "Вот твой халат. Продень одну ручку!",
+    audioKey: "bath/bath-38.mp3",
   },
   {
     id: "bath-39",
@@ -274,6 +311,7 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Your slippers are right by the door.",
     russian: "Твои тапочки у самой двери.",
+    audioKey: "bath/bath-39.mp3",
   },
   {
     id: "bath-40",
@@ -281,5 +319,6 @@ export const BATH_PHRASES: Phrase[] = [
     topicId: "bath-drying",
     english: "Shall we hang the wet towel here?",
     russian: "Повесим мокрое полотенце сюда?",
+    audioKey: "bath/bath-40.mp3",
   },
 ];

@@ -7,7 +7,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "Good morning, sweetheart!",
     russian: "Доброе утро, солнышко!",
-    isFeatured: true,
+    audioKey: "morning/morning-1.mp3",
   },
   {
     id: "morning-2",
@@ -16,6 +16,7 @@ export const MORNING_PHRASES: Phrase[] = [
 
     english: "Did you sleep well?",
     russian: "Ты хорошо спал?",
+    audioKey: "morning/morning-2.mp3",
   },
   {
     id: "morning-3",
@@ -24,6 +25,7 @@ export const MORNING_PHRASES: Phrase[] = [
 
     english: "Let's get up!",
     russian: "Давай вставать!",
+    audioKey: "morning/morning-3.mp3",
   },
   {
     id: "morning-4",
@@ -31,6 +33,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Let's open the curtains.",
     russian: "Давай откроем шторы.",
+    audioKey: "morning/morning-4.mp3",
   },
   {
     id: "morning-5",
@@ -38,6 +41,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Time to wake up. Let's stretch!",
     russian: "Пора просыпаться. Давай потянемся!",
+    audioKey: "morning/morning-5.mp3",
   },
   {
     id: "morning-13",
@@ -45,6 +49,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Are you still sleepy?",
     russian: "Тебе всё ещё хочется спать?",
+    audioKey: "morning/morning-6.mp3",
   },
   {
     id: "morning-14",
@@ -52,6 +57,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Just one more minute, please.",
     russian: "Ещё одну минутку, пожалуйста.",
+    audioKey: "morning/morning-7.mp3",
   },
   {
     id: "morning-15",
@@ -59,6 +65,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Can you hear the birds outside?",
     russian: "Слышишь, как за окном поют птицы?",
+    audioKey: "morning/morning-8.mp3",
   },
   {
     id: "morning-16",
@@ -66,6 +73,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "I can hear them!",
     russian: "Я их слышу!",
+    audioKey: "morning/morning-9.mp3",
   },
   {
     id: "morning-17",
@@ -73,6 +81,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Shall we wake up your teddy bear?",
     russian: "Разбудим твоего мишку?",
+    audioKey: "morning/morning-10.mp3",
   },
   {
     id: "morning-18",
@@ -80,6 +89,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Wake up, Teddy!",
     russian: "Просыпайся, мишка!",
+    audioKey: "morning/morning-11.mp3",
   },
   {
     id: "morning-19",
@@ -87,6 +97,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Where are your slippers?",
     russian: "Где твои тапочки?",
+    audioKey: "morning/morning-12.mp3",
   },
   {
     id: "morning-20",
@@ -94,6 +105,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "They're under the bed!",
     russian: "Они под кроватью!",
+    audioKey: "morning/morning-13.mp3",
   },
   {
     id: "morning-21",
@@ -101,6 +113,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-waking-up",
     english: "Okay, I'm getting up!",
     russian: "Ладно, я встаю!",
+    audioKey: "morning/morning-14.mp3",
   },
   {
     id: "morning-6",
@@ -108,6 +121,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "Would you like a hug or a kiss?",
     russian: "Хочешь обняться или поцеловаться?",
+    audioKey: "morning/morning-15.mp3",
   },
   {
     id: "morning-7",
@@ -115,6 +129,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "A hug, please!",
     russian: "Обними меня, пожалуйста!",
+    audioKey: "morning/morning-16.mp3",
   },
   {
     id: "morning-8",
@@ -122,6 +137,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "What shall we do first today?",
     russian: "Что сегодня сделаем сначала?",
+    audioKey: "morning/morning-17.mp3",
   },
   {
     id: "morning-9",
@@ -129,6 +145,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "First let's get dressed. Then we can play.",
     russian: "Сначала давай оденемся. Потом можно поиграть.",
+    audioKey: "morning/morning-18.mp3",
   },
   {
     id: "morning-10",
@@ -136,6 +153,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "I slept well. I had a funny dream!",
     russian: "Я хорошо спал. Мне приснился забавный сон!",
+    audioKey: "morning/morning-19.mp3",
   },
   {
     id: "morning-11",
@@ -143,6 +161,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Would you like milk in your porridge?",
     russian: "Хочешь добавить молока в кашу?",
+    audioKey: "morning/morning-20.mp3",
   },
   {
     id: "morning-12",
@@ -150,6 +169,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Yes, please. Can I have a spoon?",
     russian: "Да, пожалуйста. Можно мне ложку?",
+    audioKey: "morning/morning-21.mp3",
   },
   {
     id: "morning-22",
@@ -157,6 +177,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "Come sit on my lap.",
     russian: "Садись ко мне на колени.",
+    audioKey: "morning/morning-22.mp3",
   },
   {
     id: "morning-23",
@@ -164,6 +185,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "Can we cuddle for a minute?",
     russian: "Можно минутку пообниматься?",
+    audioKey: "morning/morning-23.mp3",
   },
   {
     id: "morning-24",
@@ -171,6 +193,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "Would you like a kiss on your cheek?",
     russian: "Хочешь, поцелую тебя в щёчку?",
+    audioKey: "morning/morning-24.mp3",
   },
   {
     id: "morning-25",
@@ -178,6 +201,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "Can I hold your hand?",
     russian: "Можно я возьму тебя за руку?",
+    audioKey: "morning/morning-25.mp3",
   },
   {
     id: "morning-26",
@@ -185,6 +209,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "I love you just the way you are.",
     russian: "Я люблю тебя таким, какой ты есть.",
+    audioKey: "morning/morning-26.mp3",
   },
   {
     id: "morning-27",
@@ -192,6 +217,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "There's that smile I love!",
     russian: "Вот и твоя улыбка, которую я так люблю!",
+    audioKey: "morning/morning-27.mp3",
   },
   {
     id: "morning-28",
@@ -199,6 +225,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-affectionate-talk",
     english: "How about a little wave for Grandma?",
     russian: "Помашем бабушке ручкой?",
+    audioKey: "morning/morning-28.mp3",
   },
   {
     id: "morning-29",
@@ -206,6 +233,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Shall we go for a walk after breakfast?",
     russian: "Пойдём гулять после завтрака?",
+    audioKey: "morning/morning-29.mp3",
   },
   {
     id: "morning-30",
@@ -213,6 +241,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Which shoes will you wear?",
     russian: "Какую обувь наденешь?",
+    audioKey: "morning/morning-30.mp3",
   },
   {
     id: "morning-31",
@@ -220,6 +249,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Let's pack your bag together.",
     russian: "Давай вместе соберём твою сумку.",
+    audioKey: "morning/morning-31.mp3",
   },
   {
     id: "morning-32",
@@ -227,6 +257,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Can I take a snack for our walk?",
     russian: "Можно взять перекус на прогулку?",
+    audioKey: "morning/morning-32.mp3",
   },
   {
     id: "morning-33",
@@ -234,6 +265,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Pick a hat to keep your ears warm.",
     russian: "Выбери шапку, чтобы ушам было тепло.",
+    audioKey: "morning/morning-33.mp3",
   },
   {
     id: "morning-34",
@@ -241,6 +273,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "We can paint later, when we get home.",
     russian: "Порисуем позже, когда вернёмся домой.",
+    audioKey: "morning/morning-34.mp3",
   },
   {
     id: "morning-35",
@@ -248,6 +281,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Who shall we visit this morning?",
     russian: "К кому сходим в гости сегодня утром?",
+    audioKey: "morning/morning-35.mp3",
   },
   {
     id: "morning-36",
@@ -255,6 +289,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-planning",
     english: "Let's call Grandpa and see if he's home.",
     russian: "Давай позвоним дедушке и узнаем, дома ли он.",
+    audioKey: "morning/morning-36.mp3",
   },
   {
     id: "morning-37",
@@ -262,6 +297,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Are you still sleepy, or shall we get up?",
     russian: "Хочешь ещё поспать или уже встанем?",
+    audioKey: "morning/morning-37.mp3",
   },
   {
     id: "morning-38",
@@ -269,6 +305,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "I'm awake, but Teddy is still asleep.",
     russian: "Я уже не сплю, а мишка ещё спит.",
+    audioKey: "morning/morning-38.mp3",
   },
   {
     id: "morning-39",
@@ -276,6 +313,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Are you hungry this morning?",
     russian: "Хочешь есть?",
+    audioKey: "morning/morning-39.mp3",
   },
   {
     id: "morning-40",
@@ -283,6 +321,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Yes! What's for breakfast?",
     russian: "Да! А что на завтрак?",
+    audioKey: "morning/morning-40.mp3",
   },
   {
     id: "morning-41",
@@ -290,6 +329,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Are you thirsty? Would you like some water?",
     russian: "Хочешь пить? Налить тебе воды?",
+    audioKey: "morning/morning-41.mp3",
   },
   {
     id: "morning-42",
@@ -297,6 +337,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Just a little water, please.",
     russian: "Совсем немного воды, пожалуйста.",
+    audioKey: "morning/morning-42.mp3",
   },
   {
     id: "morning-43",
@@ -304,6 +345,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Are you ready to get dressed?",
     russian: "Ты уже готов одеваться?",
+    audioKey: "morning/morning-43.mp3",
   },
   {
     id: "morning-44",
@@ -311,6 +353,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-questions-and-answers",
     english: "Almost! Can you help me find my socks?",
     russian: "Почти! Поможешь мне найти носки?",
+    audioKey: "morning/morning-44.mp3",
   },
   {
     id: "morning-45",
@@ -318,6 +361,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "What would you like for breakfast?",
     russian: "Что ты хочешь на завтрак?",
+    audioKey: "morning/morning-45.mp3",
   },
   {
     id: "morning-46",
@@ -325,6 +369,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "An egg and some toast, please.",
     russian: "Яйцо и поджаренный хлеб, пожалуйста.",
+    audioKey: "morning/morning-46.mp3",
   },
   {
     id: "morning-47",
@@ -332,6 +377,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Would you like butter on your toast?",
     russian: "Намазать твой тост маслом?",
+    audioKey: "morning/morning-47.mp3",
   },
   {
     id: "morning-48",
@@ -339,6 +385,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Here's a bowl for your porridge.",
     russian: "Вот миска для твоей каши.",
+    audioKey: "morning/morning-48.mp3",
   },
   {
     id: "morning-49",
@@ -346,6 +393,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Can I pour the milk myself?",
     russian: "Можно я сам налью молоко?",
+    audioKey: "morning/morning-49.mp3",
   },
   {
     id: "morning-50",
@@ -353,6 +401,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Let's stir the porridge together.",
     russian: "Давай вместе помешаем кашу.",
+    audioKey: "morning/morning-50.mp3",
   },
   {
     id: "morning-51",
@@ -360,6 +409,7 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "Is it still hot or just warm now?",
     russian: "Каша ещё горячая или уже тёплая?",
+    audioKey: "morning/morning-51.mp3",
   },
   {
     id: "morning-52",
@@ -367,5 +417,6 @@ export const MORNING_PHRASES: Phrase[] = [
     topicId: "morning-breakfast",
     english: "It's warm now. I'm ready to eat!",
     russian: "Уже тёплая. Можно есть!",
+    audioKey: "morning/morning-52.mp3",
   },
 ];

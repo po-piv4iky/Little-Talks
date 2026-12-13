@@ -6,6 +6,9 @@
   "hideTranslationHint": "Скрыть картинку и перевод.",
   "previousWord": "Предыдущее слово",
   "nextWord": "Следующее слово",
+  "playPhrase": "Воспроизвести фразу «{{phrase}}»",
+  "audioUnavailable": "Для этой фразы нет записи.",
+  "audioPlaybackFailed": "Не удалось воспроизвести запись до конца. Попробуйте ещё раз.",
   "emptyTopic": "В этой теме пока нет фраз.",
   "notFound": {
     "title": "Ситуация не найдена",

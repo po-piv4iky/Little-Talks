@@ -6,6 +6,9 @@
   "hideTranslationHint": "Hide the picture and translation.",
   "previousWord": "Previous word",
   "nextWord": "Next word",
+  "playPhrase": "Play phrase: {{phrase}}",
+  "audioUnavailable": "No recording is available for this phrase.",
+  "audioPlaybackFailed": "Playback was interrupted. Try again.",
   "emptyTopic": "There are no phrases in this topic yet.",
   "notFound": {
     "title": "Activity not found",

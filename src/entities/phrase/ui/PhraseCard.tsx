@@ -1,46 +1,30 @@
-import { Pressable, StyleSheet, View } from "react-native";
+import type { ReactNode } from "react";
+import { StyleSheet, View } from "react-native";
 
 import { useAppTheme } from "@/shared/theme";
-import { StyledIcon, StyledText } from "@/shared/ui";
+import { StyledText } from "@/shared/ui";
 
-import { speak } from "@/shared/speech";
 import type { Phrase } from "../model/phrase.types";
-
 
 interface PhraseCardProps {
   phrase: Phrase;
+  action: ReactNode;
+  isActive: boolean;
 }
 
-export function PhraseCard({ phrase }: PhraseCardProps) {
+export function PhraseCard({ phrase, action, isActive }: PhraseCardProps) {
   const { colors } = useAppTheme();
-  const handleSpeak = () => {
-    speak(phrase.english);
-  };
+  const backgroundColor = isActive ? colors.surfaceTertiary : colors.surface;
 
   return (
-    <View
-      style={[
-        styles.container,
-        { backgroundColor: colors.surface },
-        phrase.isFeatured && styles.featured,
-      ]}
-    >
+    <View style={[styles.container, { backgroundColor }]}>
       <View style={styles.header}>
-        <StyledText variant="labelSm" color="secondary">
-          {phrase.isFeatured ? "MAIN PHRASE" : "USEFUL PHRASE"}
+        <StyledText variant="titleMd" style={styles.english}>
+          {phrase.english}
         </StyledText>
 
-        <Pressable
-          onPress={handleSpeak}
-          accessibilityRole="button"
-          accessibilityLabel={`Listen: ${phrase.english}`}
-          hitSlop={10}
-        >
-          <StyledIcon name="volume-high-outline" />
-        </Pressable>
+        {action}
       </View>
-
-      <StyledText variant="titleMd">{phrase.english}</StyledText>
 
       <StyledText variant="bodyMd" color="secondary">
         {phrase.russian}
@@ -55,13 +39,10 @@ const styles = StyleSheet.create({
     borderRadius: 18,
     gap: 10,
   },
-  featured: {
-    borderWidth: 1,
-    borderColor: "#75B798",
-  },
   header: {
     flexDirection: "row",
-    justifyContent: "space-between",
     alignItems: "center",
+    gap: 10,
   },
+  english: { flex: 1 },
 });

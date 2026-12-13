@@ -7,7 +7,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Time for bed, sleepyhead.",
     russian: "Время спать, соня.",
-    isFeatured: true,
+    audioKey: "bedtime/bedtime-1.mp3",
   },
   {
     id: "bedtime-2",
@@ -15,6 +15,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Let's put on your pajamas.",
     russian: "Давай наденем пижаму.",
+    audioKey: "bedtime/bedtime-2.mp3",
   },
   {
     id: "bedtime-3",
@@ -22,6 +23,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "Pick a book for a bedtime story.",
     russian: "Выбери книжку для сказки на ночь.",
+    audioKey: "bedtime/bedtime-3.mp3",
   },
   {
     id: "bedtime-4",
@@ -29,6 +31,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Goodnight, sleep tight.",
     russian: "Спокойной ночи, спи сладко.",
+    audioKey: "bedtime/bedtime-4.mp3",
   },
   {
     id: "bedtime-5",
@@ -36,6 +39,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "I love you to the moon and back.",
     russian: "Я люблю тебя до луны и обратно.",
+    audioKey: "bedtime/bedtime-5.mp3",
   },
   {
     id: "bedtime-6",
@@ -43,6 +47,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "These pajamas are so soft. Can you find the sleeve?",
     russian: "Какая мягкая пижама. Можешь найти рукав?",
+    audioKey: "bedtime/bedtime-6.mp3",
   },
   {
     id: "bedtime-7",
@@ -50,6 +55,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "One last button and you're ready.",
     russian: "Осталась одна пуговица, и всё готово.",
+    audioKey: "bedtime/bedtime-7.mp3",
   },
   {
     id: "bedtime-8",
@@ -57,6 +63,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "Shall we read a story together?",
     russian: "Почитаем вместе историю?",
+    audioKey: "bedtime/bedtime-8.mp3",
   },
   {
     id: "bedtime-9",
@@ -64,6 +71,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "Yes! Can I turn the page?",
     russian: "Да! Можно я переверну страницу?",
+    audioKey: "bedtime/bedtime-9.mp3",
   },
   {
     id: "bedtime-10",
@@ -71,6 +79,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "Can you see the moon in the dark sky?",
     russian: "Видишь луну на тёмном небе?",
+    audioKey: "bedtime/bedtime-10.mp3",
   },
   {
     id: "bedtime-11",
@@ -78,6 +87,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "Yes, and there's a star beside it!",
     russian: "Да, а рядом с ней звезда!",
+    audioKey: "bedtime/bedtime-11.mp3",
   },
   {
     id: "bedtime-12",
@@ -85,6 +95,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Put your head on your pillow. Here's your blanket.",
     russian: "Положи голову на подушку. Вот твоё одеяло.",
+    audioKey: "bedtime/bedtime-12.mp3",
   },
   {
     id: "bedtime-13",
@@ -92,6 +103,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Are you cozy now? Goodnight, my love.",
     russian: "Тебе теперь уютно? Спокойной ночи, солнышко.",
+    audioKey: "bedtime/bedtime-13.mp3",
   },
   {
     id: "bedtime-14",
@@ -99,6 +111,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Your pajamas are in the bottom drawer.",
     russian: "Твоя пижама в нижнем ящике.",
+    audioKey: "bedtime/bedtime-14.mp3",
   },
   {
     id: "bedtime-15",
@@ -106,6 +119,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "I want the ones with stripes!",
     russian: "Я хочу пижаму в полоску!",
+    audioKey: "bedtime/bedtime-15.mp3",
   },
   {
     id: "bedtime-16",
@@ -113,6 +127,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Does this top go with these pants?",
     russian: "Этот верх подходит к этим штанам?",
+    audioKey: "bedtime/bedtime-16.mp3",
   },
   {
     id: "bedtime-17",
@@ -120,6 +135,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Oops, my top is inside out!",
     russian: "Ой, я надел пижамную кофту наизнанку!",
+    audioKey: "bedtime/bedtime-17.mp3",
   },
   {
     id: "bedtime-18",
@@ -127,6 +143,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Hold the bottom while I pull up the zipper.",
     russian: "Придержи внизу, пока я застегну молнию.",
+    audioKey: "bedtime/bedtime-18.mp3",
   },
   {
     id: "bedtime-19",
@@ -134,6 +151,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-pajamas",
     english: "Can you get both feet through the legs of your pajamas?",
     russian: "Сможешь просунуть ножки в обе штанины?",
+    audioKey: "bedtime/bedtime-19.mp3",
   },
   {
     id: "bedtime-20",
@@ -141,6 +159,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "What's on the cover of this book?",
     russian: "Что на обложке этой книжки?",
+    audioKey: "bedtime/bedtime-20.mp3",
   },
   {
     id: "bedtime-21",
@@ -148,6 +167,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "There's a little rabbit in the picture.",
     russian: "На картинке маленький кролик.",
+    audioKey: "bedtime/bedtime-21.mp3",
   },
   {
     id: "bedtime-22",
@@ -155,6 +175,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "Where will the rabbit hide?",
     russian: "Куда спрячется кролик?",
+    audioKey: "bedtime/bedtime-22.mp3",
   },
   {
     id: "bedtime-23",
@@ -162,6 +183,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "Look behind that tree!",
     russian: "Посмотри за тем деревом!",
+    audioKey: "bedtime/bedtime-23.mp3",
   },
   {
     id: "bedtime-24",
@@ -169,6 +191,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "Let's whisper so the fox can't hear us.",
     russian: "Давай шептать, чтобы лиса нас не услышала.",
+    audioKey: "bedtime/bedtime-24.mp3",
   },
   {
     id: "bedtime-25",
@@ -176,6 +199,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "What do you think happens next?",
     russian: "Как думаешь, что будет дальше?",
+    audioKey: "bedtime/bedtime-25.mp3",
   },
   {
     id: "bedtime-26",
@@ -183,6 +207,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-story",
     english: "That's the end. Which part did you like best?",
     russian: "Вот и конец. Что тебе понравилось больше всего?",
+    audioKey: "bedtime/bedtime-26.mp3",
   },
   {
     id: "bedtime-27",
@@ -190,6 +215,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "Come to the window and look outside.",
     russian: "Подойди к окну и посмотри на улицу.",
+    audioKey: "bedtime/bedtime-27.mp3",
   },
   {
     id: "bedtime-28",
@@ -197,6 +223,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "A cloud is hiding the moon!",
     russian: "Облако закрыло луну!",
+    audioKey: "bedtime/bedtime-28.mp3",
   },
   {
     id: "bedtime-29",
@@ -204,6 +231,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "That star is so bright!",
     russian: "Какая яркая звезда!",
+    audioKey: "bedtime/bedtime-29.mp3",
   },
   {
     id: "bedtime-30",
@@ -211,6 +239,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "See the streetlight by the gate?",
     russian: "Видишь фонарь у ворот?",
+    audioKey: "bedtime/bedtime-30.mp3",
   },
   {
     id: "bedtime-31",
@@ -218,6 +247,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "The street is quiet now.",
     russian: "На улице теперь тихо.",
+    audioKey: "bedtime/bedtime-31.mp3",
   },
   {
     id: "bedtime-32",
@@ -225,6 +255,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "Can you hear the rain on the roof?",
     russian: "Слышишь, как дождь стучит по крыше?",
+    audioKey: "bedtime/bedtime-32.mp3",
   },
   {
     id: "bedtime-33",
@@ -232,6 +263,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-night",
     english: "Let's close the curtains and say goodnight to the moon.",
     russian: "Давай закроем шторы и пожелаем луне спокойной ночи.",
+    audioKey: "bedtime/bedtime-33.mp3",
   },
   {
     id: "bedtime-34",
@@ -239,6 +271,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Shall we tuck in your teddy bear too?",
     russian: "Мишку тоже укроем?",
+    audioKey: "bedtime/bedtime-34.mp3",
   },
   {
     id: "bedtime-35",
@@ -246,6 +279,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Can you leave the night-light on?",
     russian: "Можно оставить ночник включённым?",
+    audioKey: "bedtime/bedtime-35.mp3",
   },
   {
     id: "bedtime-36",
@@ -253,6 +287,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Which lullaby would you like me to sing?",
     russian: "Какую колыбельную тебе спеть?",
+    audioKey: "bedtime/bedtime-36.mp3",
   },
   {
     id: "bedtime-37",
@@ -260,6 +295,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Close your eyes and listen to the song.",
     russian: "Закрой глаза и послушай песенку.",
+    audioKey: "bedtime/bedtime-37.mp3",
   },
   {
     id: "bedtime-38",
@@ -267,6 +303,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "I'll sit beside you for a little while.",
     russian: "Я немного посижу рядом с тобой.",
+    audioKey: "bedtime/bedtime-38.mp3",
   },
   {
     id: "bedtime-39",
@@ -274,6 +311,7 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "Let's play together again tomorrow.",
     russian: "Давай завтра снова поиграем вместе.",
+    audioKey: "bedtime/bedtime-39.mp3",
   },
   {
     id: "bedtime-40",
@@ -281,5 +319,6 @@ export const BEDTIME_PHRASES: Phrase[] = [
     topicId: "bedtime-goodnight",
     english: "See you in the morning, my little star.",
     russian: "До утра, моя звёздочка.",
+    audioKey: "bedtime/bedtime-40.mp3",
   },
 ];

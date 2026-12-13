@@ -3,18 +3,15 @@
   "compilerOptions": {
     "strict": true,
     "paths": {
-      "@/*": [
-        "./src/*"
-      ],
-      "@/assets/*": [
-        "./assets/*"
-      ]
+      "@/*": ["./src/*"],
+      "@/assets/*": ["./assets/*"],
+      "@bath/*": ["./assets/audio/phrases/bath/*"],
+      "@bedtime/*": ["./assets/audio/phrases/bedtime/*"],
+      "@body/*": ["./assets/audio/phrases/body/*"],
+      "@meal/*": ["./assets/audio/phrases/meal/*"],
+      "@morning/*": ["./assets/audio/phrases/morning/*"],
+      "@play/*": ["./assets/audio/phrases/play/*"]
     }
   },
-  "include": [
-    "**/*.ts",
-    "**/*.tsx",
-    ".expo/types/**/*.ts",
-    "expo-env.d.ts"
-  ]
+  "include": ["**/*.ts", "**/*.tsx", ".expo/types/**/*.ts", "expo-env.d.ts"]
 }

@@ -4,8 +4,9 @@ import {
   type Activity,
   type ActivityTopic,
 } from "@/entities/activity";
-import { getActivityPhrases, PhraseCard } from "@/entities/phrase";
+import { getActivityPhrases, PHRASE_AUDIO, PhraseCard } from "@/entities/phrase";
 import { getTopicWords } from "@/entities/word";
+import { PlayPhraseButton, usePhraseAudio } from "@/features/play-phrase";
 import { IconButton, StyledText } from "@/shared/ui";
 import { PageLayout } from "@/widgets/page-layout";
 import { useRouter } from "expo-router";
@@ -21,6 +22,7 @@ interface ActivityPageProps {
 
 export function ActivityPage({ activity }: ActivityPageProps) {
   const activityId = activity.id;
+  const { playPhrase, activePhraseId, isBusy, error } = usePhraseAudio();
   const router = useRouter();
   const { t } = useTranslation(["activities", "navigation"]);
   const topics = getActivityTopics(activityId);
@@ -65,8 +67,24 @@ export function ActivityPage({ activity }: ActivityPageProps) {
           />
         </>
       )}
+      {error && (
+        <StyledText accessibilityRole="alert" color="error">
+          {t(error === "AUDIO_NOT_FOUND" ? "audioUnavailable" : "audioPlaybackFailed")}
+        </StyledText>
+      )}
       {visiblePhrases.map((phrase) => (
-        <PhraseCard key={phrase.id} phrase={phrase} />
+        <PhraseCard
+          key={phrase.id}
+          phrase={phrase}
+          isActive={activePhraseId === phrase.id}
+          action={
+            <PlayPhraseButton
+              phrase={phrase}
+              disabled={isBusy || !phrase.audioKey || PHRASE_AUDIO[phrase.audioKey] == null}
+              onPlay={playPhrase}
+            />
+          }
+        />
       ))}
       {activeTopicId !== undefined && visiblePhrases.length === 0 && (
         <StyledText color="secondary">{t("emptyTopic")}</StyledText>

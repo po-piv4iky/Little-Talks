@@ -7,6 +7,8 @@ import { MEAL_PHRASES } from "./meal.phrases";
 import { MORNING_PHRASES } from "./morning.phrases";
 import { PLAY_PHRASES } from "./play.phrases";
 
+export * from "./phrase-audio.constant";
+
 export const ACTIVITY_PHRASES: Record<ActivityId, Phrase[]> = {
   morning: MORNING_PHRASES,
   bath: BATH_PHRASES,

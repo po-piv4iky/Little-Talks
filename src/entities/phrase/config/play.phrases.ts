@@ -7,7 +7,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Let's play together!",
     russian: "Давай играть вместе!",
-    isFeatured: true,
+    audioKey: "play/play-1.mp3",
   },
   {
     id: "play-2",
@@ -15,6 +15,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "What should we build with blocks?",
     russian: "Что нам построить из кубиков?",
+    audioKey: "play/play-2.mp3",
   },
   {
     id: "play-3",
@@ -22,6 +23,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "Let's go to the park.",
     russian: "Пойдем в парк.",
+    audioKey: "play/play-3.mp3",
   },
   {
     id: "play-4",
@@ -29,6 +31,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Time to clean up the toys.",
     russian: "Пора убрать игрушки.",
+    audioKey: "play/play-4.mp3",
   },
   {
     id: "play-5",
@@ -36,6 +39,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "You are so good at this!",
     russian: "У тебя так хорошо получается!",
+    audioKey: "play/play-5.mp3",
   },
   {
     id: "play-6",
@@ -43,6 +47,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Let's stack the blocks.",
     russian: "Давай поставим кубики друг на друга.",
+    audioKey: "play/play-6.mp3",
   },
   {
     id: "play-7",
@@ -50,6 +55,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Look how tall our tower is!",
     russian: "Смотри, какая высокая у нас башня!",
+    audioKey: "play/play-7.mp3",
   },
   {
     id: "play-8",
@@ -57,6 +63,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Roll the ball to me. I'll catch it.",
     russian: "Кати мяч ко мне. Я его поймаю.",
+    audioKey: "play/play-8.mp3",
   },
   {
     id: "play-9",
@@ -64,6 +71,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Your turn! Here it comes.",
     russian: "Твоя очередь! Лови.",
+    audioKey: "play/play-9.mp3",
   },
   {
     id: "play-10",
@@ -71,6 +79,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "The swing or the slide?",
     russian: "На качели или на горку?",
+    audioKey: "play/play-10.mp3",
   },
   {
     id: "play-11",
@@ -78,6 +87,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "The slide! Can we go again?",
     russian: "На горку! Можно ещё раз?",
+    audioKey: "play/play-11.mp3",
   },
   {
     id: "play-12",
@@ -85,6 +95,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Let's put away the toys. Where does the train go?",
     russian: "Давай уберём игрушки. Куда положим поезд?",
+    audioKey: "play/play-12.mp3",
   },
   {
     id: "play-13",
@@ -92,6 +103,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Inside the box!",
     russian: "В коробку!",
+    audioKey: "play/play-13.mp3",
   },
   {
     id: "play-14",
@@ -99,6 +111,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Let's build a bridge for your train.",
     russian: "Давай построим мост для твоего поезда.",
+    audioKey: "play/play-14.mp3",
   },
   {
     id: "play-15",
@@ -106,6 +119,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Can the train fit under the bridge?",
     russian: "Поезд проедет под мостом?",
+    audioKey: "play/play-15.mp3",
   },
   {
     id: "play-16",
@@ -113,6 +127,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "I need a roof for my house.",
     russian: "Мне нужна крыша для моего домика.",
+    audioKey: "play/play-16.mp3",
   },
   {
     id: "play-17",
@@ -120,6 +135,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Leave a gap for the door.",
     russian: "Оставь место для двери.",
+    audioKey: "play/play-17.mp3",
   },
   {
     id: "play-18",
@@ -127,6 +143,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Ready to knock it down?",
     russian: "Ну что, снесём башню?",
+    audioKey: "play/play-18.mp3",
   },
   {
     id: "play-19",
@@ -134,6 +151,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-blocks",
     english: "Let's build a garage next.",
     russian: "А теперь давай построим гараж.",
+    audioKey: "play/play-19.mp3",
   },
   {
     id: "play-20",
@@ -141,6 +159,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Give the ball a little kick.",
     russian: "Легонько пни мяч.",
+    audioKey: "play/play-20.mp3",
   },
   {
     id: "play-21",
@@ -148,6 +167,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Can you bounce it twice?",
     russian: "Можешь два раза ударить мячом об пол?",
+    audioKey: "play/play-21.mp3",
   },
   {
     id: "play-22",
@@ -155,6 +175,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Throw it up in the air!",
     russian: "Подбрось его вверх!",
+    audioKey: "play/play-22.mp3",
   },
   {
     id: "play-23",
@@ -162,6 +183,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Look, it landed in the basket!",
     russian: "Смотри, он попал в корзину!",
+    audioKey: "play/play-23.mp3",
   },
   {
     id: "play-24",
@@ -169,6 +191,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "I can roll it through your legs.",
     russian: "Я могу прокатить мяч между твоими ногами.",
+    audioKey: "play/play-24.mp3",
   },
   {
     id: "play-25",
@@ -176,6 +199,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Come a little closer. I'll pass you the ball.",
     russian: "Подойди поближе. Я передам тебе мяч.",
+    audioKey: "play/play-25.mp3",
   },
   {
     id: "play-26",
@@ -183,6 +207,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-ball",
     english: "Can you aim for the big box?",
     russian: "Попробуешь попасть в большую коробку?",
+    audioKey: "play/play-26.mp3",
   },
   {
     id: "play-27",
@@ -190,6 +215,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "Look at the paw prints in the sand.",
     russian: "Посмотри на следы лап на песке.",
+    audioKey: "play/play-27.mp3",
   },
   {
     id: "play-28",
@@ -197,6 +223,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "There's a ladybug on that leaf.",
     russian: "На том листочке божья коровка.",
+    audioKey: "play/play-28.mp3",
   },
   {
     id: "play-29",
@@ -204,6 +231,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "Can you spot a yellow flower?",
     russian: "Видишь где-нибудь жёлтый цветок?",
+    audioKey: "play/play-29.mp3",
   },
   {
     id: "play-30",
@@ -211,6 +239,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "Let's dig a hole together.",
     russian: "Давай вместе выкопаем ямку.",
+    audioKey: "play/play-30.mp3",
   },
   {
     id: "play-31",
@@ -218,6 +247,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "Can you climb up the steps?",
     russian: "Можешь подняться по ступенькам?",
+    audioKey: "play/play-31.mp3",
   },
   {
     id: "play-32",
@@ -225,6 +255,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "I'll wait for you at the bottom of the slide.",
     russian: "Я подожду тебя внизу у горки.",
+    audioKey: "play/play-32.mp3",
   },
   {
     id: "play-33",
@@ -232,6 +263,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-park",
     english: "Let's sit on the bench for a minute.",
     russian: "Давай присядем на минутку на скамейку.",
+    audioKey: "play/play-33.mp3",
   },
   {
     id: "play-34",
@@ -239,6 +271,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Let's pick up the cars first.",
     russian: "Давай сначала соберём машинки.",
+    audioKey: "play/play-34.mp3",
   },
   {
     id: "play-35",
@@ -246,6 +279,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Park the bus next to the cars.",
     russian: "Поставь автобус рядом с машинками.",
+    audioKey: "play/play-35.mp3",
   },
   {
     id: "play-36",
@@ -253,6 +287,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Where does this puzzle go?",
     russian: "Куда положим этот пазл?",
+    audioKey: "play/play-36.mp3",
   },
   {
     id: "play-37",
@@ -260,6 +295,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "The shelf has room for your books.",
     russian: "На полке есть место для твоих книжек.",
+    audioKey: "play/play-37.mp3",
   },
   {
     id: "play-38",
@@ -267,6 +303,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "I found the missing piece!",
     russian: "Вот и недостающая деталь!",
+    audioKey: "play/play-38.mp3",
   },
   {
     id: "play-39",
@@ -274,6 +311,7 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Put the lid on the box.",
     russian: "Закрой коробку крышкой.",
+    audioKey: "play/play-39.mp3",
   },
   {
     id: "play-40",
@@ -281,5 +319,6 @@ export const PLAY_PHRASES: Phrase[] = [
     topicId: "play-tidying",
     english: "Look, the floor is clear!",
     russian: "Смотри, на полу теперь ничего не лежит!",
+    audioKey: "play/play-40.mp3",
   },
 ];

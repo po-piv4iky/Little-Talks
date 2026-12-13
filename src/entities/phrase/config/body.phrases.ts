@@ -7,7 +7,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Let's brush our teeth.",
     russian: "Давай почистим зубки.",
-    isFeatured: true,
+    audioKey: "body/body-1.mp3",
   },
   {
     id: "body-2",
@@ -15,6 +15,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Wash your hands with soap.",
     russian: "Помой ручки с мылом.",
+    audioKey: "body/body-2.mp3",
   },
   {
     id: "body-3",
@@ -22,6 +23,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Let's brush your hair.",
     russian: "Давай расчешем волосы.",
+    audioKey: "body/body-3.mp3",
   },
   {
     id: "body-4",
@@ -29,6 +31,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Time to get dressed.",
     russian: "Время одеваться.",
+    audioKey: "body/body-4.mp3",
   },
   {
     id: "body-5",
@@ -36,6 +39,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Look how clean you are!",
     russian: "Посмотри, какой ты чистый!",
+    audioKey: "body/body-5.mp3",
   },
   {
     id: "body-6",
@@ -43,6 +47,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Where are your toes?",
     russian: "Где у тебя пальчики на ногах?",
+    audioKey: "body/body-6.mp3",
   },
   {
     id: "body-7",
@@ -50,6 +55,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "There they are! Can you wiggle them?",
     russian: "Вот они! Можешь ими пошевелить?",
+    audioKey: "body/body-7.mp3",
   },
   {
     id: "body-8",
@@ -57,6 +63,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Touch your foot with your fingers.",
     russian: "Коснись стопы пальцами руки.",
+    audioKey: "body/body-8.mp3",
   },
   {
     id: "body-9",
@@ -64,6 +71,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Can you bend your knees?",
     russian: "Можешь согнуть колени?",
+    audioKey: "body/body-9.mp3",
   },
   {
     id: "body-10",
@@ -71,6 +79,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Now reach up high with both arms.",
     russian: "А теперь потянись обеими руками высоко вверх.",
+    audioKey: "body/body-10.mp3",
   },
   {
     id: "body-11",
@@ -78,6 +87,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Would you like a gentle back rub?",
     russian: "Хочешь, я нежно поглажу тебе спинку?",
+    audioKey: "body/body-11.mp3",
   },
   {
     id: "body-12",
@@ -85,6 +95,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Shall I rub your shoulders or stop?",
     russian: "Погладить тебе плечи или остановиться?",
+    audioKey: "body/body-12.mp3",
   },
   {
     id: "body-13",
@@ -92,6 +103,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Stop, please.",
     russian: "Остановись, пожалуйста.",
+    audioKey: "body/body-13.mp3",
   },
   {
     id: "body-14",
@@ -99,6 +111,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Here's your brush. Shall we brush your hair?",
     russian: "Вот твоя щётка. Причешемся?",
+    audioKey: "body/body-14.mp3",
   },
   {
     id: "body-15",
@@ -106,6 +119,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Can you tap your toes on the floor?",
     russian: "Можешь постучать пальчиками ног по полу?",
+    audioKey: "body/body-15.mp3",
   },
   {
     id: "body-16",
@@ -113,6 +127,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Show me your heel.",
     russian: "Покажи мне свою пятку.",
+    audioKey: "body/body-16.mp3",
   },
   {
     id: "body-17",
@@ -120,6 +135,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Let's count the toes on one foot.",
     russian: "Давай посчитаем пальчики на одной ноге.",
+    audioKey: "body/body-17.mp3",
   },
   {
     id: "body-18",
@@ -127,6 +143,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Which finger is your thumb?",
     russian: "Какой из этих пальцев большой?",
+    audioKey: "body/body-18.mp3",
   },
   {
     id: "body-19",
@@ -134,6 +151,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Can you tiptoe like a quiet little mouse?",
     russian: "Можешь пройти на цыпочках тихонько, как мышка?",
+    audioKey: "body/body-19.mp3",
   },
   {
     id: "body-20",
@@ -141,6 +159,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Does the rug tickle your bare feet?",
     russian: "Коврик щекочет тебе босые ножки?",
+    audioKey: "body/body-20.mp3",
   },
   {
     id: "body-21",
@@ -148,6 +167,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-toes",
     english: "Can your big toes touch each other?",
     russian: "Можешь соединить большие пальцы ног?",
+    audioKey: "body/body-21.mp3",
   },
   {
     id: "body-22",
@@ -155,6 +175,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Let's jump over this line.",
     russian: "Давай перепрыгнем через эту линию.",
+    audioKey: "body/body-22.mp3",
   },
   {
     id: "body-23",
@@ -162,6 +183,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Can you hop on one foot?",
     russian: "Можешь попрыгать на одной ноге?",
+    audioKey: "body/body-23.mp3",
   },
   {
     id: "body-24",
@@ -169,6 +191,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Turn around so I can see your back.",
     russian: "Повернись и покажи мне спинку.",
+    audioKey: "body/body-24.mp3",
   },
   {
     id: "body-25",
@@ -176,6 +199,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Let's clap our hands to the music.",
     russian: "Давай похлопаем в ладоши под музыку.",
+    audioKey: "body/body-25.mp3",
   },
   {
     id: "body-26",
@@ -183,6 +207,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Can you march like a soldier?",
     russian: "Можешь пошагать, как солдатик?",
+    audioKey: "body/body-26.mp3",
   },
   {
     id: "body-27",
@@ -190,6 +215,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Stretch your arms out like wings.",
     russian: "Вытяни руки в стороны, как крылья.",
+    audioKey: "body/body-27.mp3",
   },
   {
     id: "body-28",
@@ -197,6 +223,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "Let's take one big step together.",
     russian: "Давай вместе сделаем один большой шаг.",
+    audioKey: "body/body-28.mp3",
   },
   {
     id: "body-29",
@@ -204,6 +231,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-movement",
     english: "When the music stops, stand still!",
     russian: "Когда музыка замолчит, замри!",
+    audioKey: "body/body-29.mp3",
   },
   {
     id: "body-30",
@@ -211,6 +239,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "My hands are warm now. Want to feel?",
     russian: "У меня руки уже тёплые. Хочешь потрогать?",
+    audioKey: "body/body-30.mp3",
   },
   {
     id: "body-31",
@@ -218,6 +247,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Can I draw a circle on your palm?",
     russian: "Можно я нарисую кружок у тебя на ладошке?",
+    audioKey: "body/body-31.mp3",
   },
   {
     id: "body-32",
@@ -225,6 +255,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Does that tickle?",
     russian: "Тебе щекотно?",
+    audioKey: "body/body-32.mp3",
   },
   {
     id: "body-33",
@@ -232,6 +263,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "A little slower, please.",
     russian: "Чуть помедленнее, пожалуйста.",
+    audioKey: "body/body-33.mp3",
   },
   {
     id: "body-34",
@@ -239,6 +271,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Let's relax our shoulders together.",
     russian: "Давай вместе расслабим плечи.",
+    audioKey: "body/body-34.mp3",
   },
   {
     id: "body-35",
@@ -246,6 +279,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "Where would you like me to start?",
     russian: "С чего ты хочешь начать?",
+    audioKey: "body/body-35.mp3",
   },
   {
     id: "body-36",
@@ -253,6 +287,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-massage",
     english: "That's enough? Okay, all done.",
     russian: "Уже хватит? Хорошо, закончили.",
+    audioKey: "body/body-36.mp3",
   },
   {
     id: "body-37",
@@ -260,6 +295,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Shall we put some toothpaste on your toothbrush?",
     russian: "Положим немного пасты на твою зубную щётку?",
+    audioKey: "body/body-37.mp3",
   },
   {
     id: "body-38",
@@ -267,6 +303,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Smile at yourself in the mirror.",
     russian: "Улыбнись себе в зеркале.",
+    audioKey: "body/body-38.mp3",
   },
   {
     id: "body-39",
@@ -274,6 +311,7 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "Which shirt would you like to wear?",
     russian: "Какую рубашку хочешь надеть?",
+    audioKey: "body/body-39.mp3",
   },
   {
     id: "body-40",
@@ -281,5 +319,6 @@ export const BODY_PHRASES: Phrase[] = [
     topicId: "body-getting-ready",
     english: "One arm in each sleeve. Can you do up the top button?",
     russian: "Продень ручки в рукава. Сможешь застегнуть верхнюю пуговицу?",
+    audioKey: "body/body-40.mp3",
   },
 ];

@@ -7,7 +7,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Time to eat!",
     russian: "Время кушать!",
-    isFeatured: true,
+    audioKey: "meal/meal-1.mp3",
   },
   {
     id: "meal-2",
@@ -15,6 +15,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "Yummy, yummy!",
     russian: "Вкусно, вкусно!",
+    audioKey: "meal/meal-2.mp3",
   },
   {
     id: "meal-3",
@@ -22,6 +23,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "Let's eat your veggies.",
     russian: "Давай съедим овощи.",
+    audioKey: "meal/meal-3.mp3",
   },
   {
     id: "meal-4",
@@ -29,6 +31,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Drink some water.",
     russian: "Попей водички.",
+    audioKey: "meal/meal-4.mp3",
   },
   {
     id: "meal-5",
@@ -36,6 +39,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "All done! Let's wipe your mouth.",
     russian: "Всё, мы закончили! Давай вытрем ротик.",
+    audioKey: "meal/meal-5.mp3",
   },
   {
     id: "meal-6",
@@ -43,6 +47,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Can you put a plate on the table?",
     russian: "Можешь поставить тарелку на стол?",
+    audioKey: "meal/meal-6.mp3",
   },
   {
     id: "meal-7",
@@ -50,6 +55,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Here's your fork and a bowl of peas.",
     russian: "Вот твоя вилка и миска с горошком.",
+    audioKey: "meal/meal-7.mp3",
   },
   {
     id: "meal-8",
@@ -57,6 +63,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "What does the carrot taste like?",
     russian: "Какая морковь на вкус?",
+    audioKey: "meal/meal-8.mp3",
   },
   {
     id: "meal-9",
@@ -64,6 +71,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "It's sweet and crunchy. The peas are sweet too.",
     russian: "Она сладкая и хрустящая. Горошек тоже сладкий.",
+    audioKey: "meal/meal-9.mp3",
   },
   {
     id: "meal-10",
@@ -71,6 +79,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Are you thirsty? I'll pour some water into your cup.",
     russian: "Хочешь пить? Я налью воды в твою чашку.",
+    audioKey: "meal/meal-10.mp3",
   },
   {
     id: "meal-11",
@@ -78,6 +87,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Take a little sip.",
     russian: "Сделай маленький глоток.",
+    audioKey: "meal/meal-11.mp3",
   },
   {
     id: "meal-12",
@@ -85,6 +95,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Would you like some more?",
     russian: "Хочешь ещё?",
+    audioKey: "meal/meal-12.mp3",
   },
   {
     id: "meal-13",
@@ -92,6 +103,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "No, thank you. I'm full.",
     russian: "Нет, спасибо. Я уже наелся.",
+    audioKey: "meal/meal-13.mp3",
   },
   {
     id: "meal-14",
@@ -99,6 +111,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Here's a napkin to wipe your mouth.",
     russian: "Вот салфетка, чтобы вытереть рот.",
+    audioKey: "meal/meal-14.mp3",
   },
   {
     id: "meal-15",
@@ -106,6 +119,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Let's set the table together.",
     russian: "Давай вместе накроем на стол.",
+    audioKey: "meal/meal-15.mp3",
   },
   {
     id: "meal-16",
@@ -113,6 +127,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "I need a spoon for my soup.",
     russian: "Мне нужна ложка для супа.",
+    audioKey: "meal/meal-16.mp3",
   },
   {
     id: "meal-17",
@@ -120,6 +135,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Can you pass the eggs, please?",
     russian: "Передай, пожалуйста, яйца.",
+    audioKey: "meal/meal-17.mp3",
   },
   {
     id: "meal-18",
@@ -127,6 +143,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Your chair is next to mine.",
     russian: "Твой стул рядом с моим.",
+    audioKey: "meal/meal-18.mp3",
   },
   {
     id: "meal-19",
@@ -134,6 +151,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Can you find the little blue cup?",
     russian: "Можешь найти маленькую синюю чашку?",
+    audioKey: "meal/meal-19.mp3",
   },
   {
     id: "meal-20",
@@ -141,6 +159,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "This bowl is for your salad.",
     russian: "Эта миска для твоего салата.",
+    audioKey: "meal/meal-20.mp3",
   },
   {
     id: "meal-21",
@@ -148,6 +167,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-table",
     english: "Shall we put the fruit in the middle?",
     russian: "Поставим фрукты посередине?",
+    audioKey: "meal/meal-21.mp3",
   },
   {
     id: "meal-22",
@@ -155,6 +175,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "This lemon is sour!",
     russian: "Какой кислый лимон!",
+    audioKey: "meal/meal-22.mp3",
   },
   {
     id: "meal-23",
@@ -162,6 +183,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "The banana is soft. Want a bite?",
     russian: "Банан мягкий. Хочешь кусочек?",
+    audioKey: "meal/meal-23.mp3",
   },
   {
     id: "meal-24",
@@ -169,6 +191,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "Is the soup too salty?",
     russian: "Суп слишком солёный?",
+    audioKey: "meal/meal-24.mp3",
   },
   {
     id: "meal-25",
@@ -176,6 +199,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "Smell the apple before you try it.",
     russian: "Понюхай яблоко, прежде чем его попробовать.",
+    audioKey: "meal/meal-25.mp3",
   },
   {
     id: "meal-26",
@@ -183,6 +207,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "Which do you like better, the apple or the pear?",
     russian: "Что тебе больше нравится, яблоко или груша?",
+    audioKey: "meal/meal-26.mp3",
   },
   {
     id: "meal-27",
@@ -190,6 +215,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-tastes",
     english: "I like how juicy this pear is.",
     russian: "Мне нравится, какая сочная эта груша.",
+    audioKey: "meal/meal-27.mp3",
   },
   {
     id: "meal-28",
@@ -197,6 +223,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Would you like milk or water?",
     russian: "Хочешь молоко или воду?",
+    audioKey: "meal/meal-28.mp3",
   },
   {
     id: "meal-29",
@@ -204,6 +231,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Can I have my water bottle, please?",
     russian: "Можно мне мою бутылку с водой?",
+    audioKey: "meal/meal-29.mp3",
   },
   {
     id: "meal-30",
@@ -211,6 +239,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Do you want a straw for your milk?",
     russian: "Хочешь трубочку для молока?",
+    audioKey: "meal/meal-30.mp3",
   },
   {
     id: "meal-31",
@@ -218,6 +247,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Hold the cup with both hands.",
     russian: "Держи чашку обеими руками.",
+    audioKey: "meal/meal-31.mp3",
   },
   {
     id: "meal-32",
@@ -225,6 +255,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Let me know when your cup is full.",
     russian: "Скажи, когда чашка наполнится.",
+    audioKey: "meal/meal-32.mp3",
   },
   {
     id: "meal-33",
@@ -232,6 +263,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "My cup is empty. Can I have some more?",
     russian: "У меня пустая чашка. Можно ещё?",
+    audioKey: "meal/meal-33.mp3",
   },
   {
     id: "meal-34",
@@ -239,6 +271,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-drinks",
     english: "Some water spilled. Let's get a towel.",
     russian: "Вода разлилась. Давай возьмём полотенце.",
+    audioKey: "meal/meal-34.mp3",
   },
   {
     id: "meal-35",
@@ -246,6 +279,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Let's save the rest for later.",
     russian: "Давай оставим остальное на потом.",
+    audioKey: "meal/meal-35.mp3",
   },
   {
     id: "meal-36",
@@ -253,6 +287,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Can I help clear the table?",
     russian: "Можно я помогу убрать со стола?",
+    audioKey: "meal/meal-36.mp3",
   },
   {
     id: "meal-37",
@@ -260,6 +295,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Put your spoon in the sink.",
     russian: "Положи ложку в раковину.",
+    audioKey: "meal/meal-37.mp3",
   },
   {
     id: "meal-38",
@@ -267,6 +303,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Look at the crumbs by your plate.",
     russian: "Посмотри, сколько крошек у твоей тарелки.",
+    audioKey: "meal/meal-38.mp3",
   },
   {
     id: "meal-39",
@@ -274,6 +311,7 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Here's a cloth to wipe the table.",
     russian: "Вот тряпочка, чтобы протереть стол.",
+    audioKey: "meal/meal-39.mp3",
   },
   {
     id: "meal-40",
@@ -281,5 +319,6 @@ export const MEAL_PHRASES: Phrase[] = [
     topicId: "meal-finished",
     english: "Thank you for lunch! I loved the fish.",
     russian: "Спасибо за обед! Рыба была очень вкусная.",
+    audioKey: "meal/meal-40.mp3",
   },
 ];
