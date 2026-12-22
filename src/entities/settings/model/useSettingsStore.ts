@@ -1,3 +1,4 @@
+import { isAgeFilter, type AgeFilter } from "@/entities/activity";
 import { isLanguage, type Language } from "@/shared/i18n";
 import { storage } from "@/shared/storage/storage";
 import { isThemeMode, type ThemeMode } from "@/shared/theme";
@@ -8,8 +9,10 @@ import { createJSONStorage, persist } from "zustand/middleware";
 interface SettingsStore {
   theme: ThemeMode;
   language: Language;
+  ageFilter: AgeFilter;
   setThemeMode: (theme: ThemeMode) => void;
   setLanguage: (language: Language) => void;
+  setAgeFilter: (ageFilter: AgeFilter) => void;
 }
 
 let restoreError: unknown;
@@ -19,12 +22,16 @@ export const useSettingsStore = create<SettingsStore>()(
     (set) => ({
       theme: "light",
       language: "ru",
+      ageFilter: "all",
 
       setThemeMode: (theme) => {
         set({ theme });
       },
       setLanguage: (language) => {
         set({ language });
+      },
+      setAgeFilter: (ageFilter) => {
+        set({ ageFilter });
       },
     }),
     {
@@ -34,6 +41,7 @@ export const useSettingsStore = create<SettingsStore>()(
       partialize: (state) => ({
         theme: state.theme,
         language: state.language,
+        ageFilter: state.ageFilter,
       }),
       merge(saved, current) {
         if (!saved || typeof saved !== "object") return current;
@@ -41,6 +49,10 @@ export const useSettingsStore = create<SettingsStore>()(
           ...current,
           theme: "theme" in saved && isThemeMode(saved.theme) ? saved.theme : current.theme,
           language: "language" in saved && isLanguage(saved.language) ? saved.language : current.language,
+          ageFilter:
+            "ageFilter" in saved && isAgeFilter(saved.ageFilter)
+              ? saved.ageFilter
+              : current.ageFilter,
         };
       },
       onRehydrateStorage: () => (_state, error: unknown) => { restoreError = error; },

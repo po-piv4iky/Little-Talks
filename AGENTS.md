@@ -332,3 +332,34 @@ Final implementation reports should include:
 When the developer asks for an explanation
 or architecture review, do not modify files
 unless implementation is explicitly requested.
+
+## Project Roadmap
+
+The main development roadmap is located at:
+
+docs/Little-Talks-Roadmap.md
+
+Before starting a roadmap task:
+
+- Read the roadmap and identify the current stage.
+- Inspect the relevant source code.
+- Explain the implementation approach.
+- Follow the existing architecture and conventions.
+
+During implementation:
+
+- Work only on the requested stage.
+- Do not implement future stages without explicit approval.
+- Keep changes focused on the current task.
+
+After implementation:
+
+- Review the resulting changes.
+- Run relevant validation checks.
+- Update completed roadmap checkboxes.
+- Keep unverified tasks unchecked.
+- Explain the implementation and engineering decisions.
+- Report remaining issues and limitations.
+
+Do not modify the roadmap structure or requirements
+without explicit approval.

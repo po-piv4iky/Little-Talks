@@ -7,7 +7,10 @@ export type Word = {
   id: string;
   english: string;
   russian: string;
-  visual: { image: ImageSourcePropType } | { icon: ComponentProps<typeof Ionicons>["name"] };
+  phraseIds?: readonly string[];
+  visual:
+    | { image: ImageSourcePropType }
+    | { icon: ComponentProps<typeof Ionicons>["name"] };
 };
 
 export type TopicWords<A extends ActivityId> = Readonly<
