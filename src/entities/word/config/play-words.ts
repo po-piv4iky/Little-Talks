@@ -46,14 +46,17 @@ export const PLAY_WORDS_BY_TOPIC = {
   "play-ball": [
     {
       id: "play-ball", english: "a ball", russian: "мяч",
+      phraseIds: ["play-8"],
       visual: { image: require("@/assets/images/words/play/ball.png") },
     },
     {
       id: "play-roll", english: "roll", russian: "катить",
+      phraseIds: ["play-8"],
       visual: { image: require("@/assets/images/words/play/roll.png") },
     },
     {
       id: "play-catch", english: "catch", russian: "ловить",
+      phraseIds: ["play-8"],
       visual: { image: require("@/assets/images/words/play/catch.png") },
     },
     {

@@ -61,6 +61,7 @@ export const PLAY_PHRASES: Phrase[] = [
     id: "play-8",
     activityId: "play",
     topicId: "play-ball",
+    ageGroups: ["12-24m"],
     english: "Roll the ball to me. I'll catch it.",
     russian: "Кати мяч ко мне. Я его поймаю.",
     audioKey: "play/play-8.mp3",

@@ -67,4 +67,15 @@ export const ACTIVITIES: Activity[] = [
     },
     icon: "moon-outline",
   },
+  {
+    id: "mirror",
+    title: "mirror.title",
+    description: "mirror.description",
+    duration: 2,
+    image: {
+      mobile: require("@/assets/images/words/shared/mirror.png"),
+      wide: require("@/assets/images/words/shared/mirror.png"),
+    },
+    icon: "happy-outline",
+  },
 ];

@@ -75,5 +75,12 @@
       "night": "Looking at the night sky",
       "goodnight": "Saying goodnight"
     }
+  },
+  "mirror": {
+    "title": "In the Mirror",
+    "description": "Say hello, smile and make faces together",
+    "topics": {
+      "hello": "Who's in the mirror?"
+    }
   }
 }

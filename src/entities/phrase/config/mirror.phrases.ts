@@ -1,0 +1,68 @@
+import type { Phrase } from "../model/phrase.types";
+
+export const MIRROR_PHRASES: Phrase[] = [
+  {
+    id: "m04-mirror-hello-p01",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Look in the mirror.",
+    russian: "Посмотри в зеркало.",
+  },
+  {
+    id: "m04-mirror-hello-p02",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Who's that?",
+    russian: "Кто это?",
+  },
+  {
+    id: "m04-mirror-hello-p03",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Is that you?",
+    russian: "Это ты?",
+  },
+  {
+    id: "m04-mirror-hello-p04",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "It is you!",
+    russian: "Это же ты!",
+  },
+  {
+    id: "m04-mirror-hello-p05",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m"],
+    english: "What a beautiful baby!",
+    russian: "Какой же ты красивый малыш!",
+  },
+  {
+    id: "m04-mirror-hello-p06",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Look at that little smile.",
+    russian: "Посмотри, какая улыбочка.",
+  },
+  {
+    id: "m04-mirror-hello-p07",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Who's my handsome boy?",
+    russian: "Кто у меня такой красавчик?",
+  },
+  {
+    id: "m04-mirror-hello-p08",
+    activityId: "mirror",
+    topicId: "mirror-hello",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "You are!",
+    russian: "Ты!",
+  },
+];

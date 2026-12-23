@@ -3,6 +3,41 @@ import type { TopicWords } from "../model/word.types";
 export const MORNING_WORDS_BY_TOPIC = {
   "morning-waking-up": [
     {
+      id: "m04-morning-waking-up-w01",
+      english: "morning",
+      russian: "утро",
+      phraseIds: ["m04-morning-waking-up-p01"],
+      visual: { icon: "sunny-outline" },
+    },
+    {
+      id: "m04-morning-waking-up-w02",
+      english: "baby",
+      russian: "малыш",
+      phraseIds: ["m04-morning-waking-up-p01"],
+      visual: { icon: "happy-outline" },
+    },
+    {
+      id: "m04-morning-waking-up-w04",
+      english: "awake",
+      russian: "не спит",
+      phraseIds: ["m04-morning-waking-up-p03"],
+      visual: { image: require("@/assets/images/words/wake-up.png") },
+    },
+    {
+      id: "m04-morning-waking-up-w05",
+      english: "sleepy",
+      russian: "сонный",
+      phraseIds: ["m04-morning-waking-up-p05"],
+      visual: { image: require("@/assets/images/words/sleepy.png") },
+    },
+    {
+      id: "m04-morning-waking-up-w06",
+      english: "eyes",
+      russian: "глаза",
+      phraseIds: ["m04-morning-waking-up-p05"],
+      visual: { image: require("@/assets/images/words/shared/eyes.png") },
+    },
+    {
       id: "wake-up", english: "wake up", russian: "просыпаться",
       visual: { image: require("@/assets/images/words/wake-up.png") },
     },
@@ -16,6 +51,7 @@ export const MORNING_WORDS_BY_TOPIC = {
     },
     {
       id: "curtains", english: "curtains", russian: "шторы",
+      phraseIds: ["morning-4"],
       visual: { image: require("@/assets/images/words/curtains.png") },
     },
     {
@@ -46,6 +82,7 @@ export const MORNING_WORDS_BY_TOPIC = {
   "morning-affectionate-talk": [
     {
       id: "sweetheart", english: "sweetheart", russian: "солнышко (обращение)",
+      phraseIds: ["morning-1"],
       visual: { image: require("@/assets/images/words/sweetheart.png") },
     },
     {
@@ -130,10 +167,12 @@ export const MORNING_WORDS_BY_TOPIC = {
   "morning-questions-and-answers": [
     {
       id: "sleep", english: "sleep", russian: "спать",
+      phraseIds: ["morning-2"],
       visual: { image: require("@/assets/images/words/sleep.png") },
     },
     {
       id: "well", english: "well", russian: "хорошо",
+      phraseIds: ["morning-2"],
       visual: { image: require("@/assets/images/words/well.png") },
     },
     {

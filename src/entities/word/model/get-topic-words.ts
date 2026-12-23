@@ -6,6 +6,7 @@ import {
   PLAY_WORDS_BY_TOPIC,
   MEAL_WORDS_BY_TOPIC,
   BEDTIME_WORDS_BY_TOPIC,
+  MIRROR_WORDS_BY_TOPIC,
 } from "../config";
 import type { Word } from "./word.types";
 
@@ -16,6 +17,7 @@ const wordsByTopic = {
   ...PLAY_WORDS_BY_TOPIC,
   ...MEAL_WORDS_BY_TOPIC,
   ...BEDTIME_WORDS_BY_TOPIC,
+  ...MIRROR_WORDS_BY_TOPIC,
 } satisfies Record<ActivityTopic["id"], readonly Word[]>;
 
 export function getTopicWords(topicId: ActivityTopic["id"]): readonly Word[] {

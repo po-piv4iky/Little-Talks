@@ -41,4 +41,7 @@ export const TOPICS_BY_ACTIVITY = {
     { id: "bedtime-night", activityId: "bedtime", titleKey: "bedtime.topics.night" },
     { id: "bedtime-goodnight", activityId: "bedtime", titleKey: "bedtime.topics.goodnight" },
   ],
+  mirror: [
+    { id: "mirror-hello", activityId: "mirror", titleKey: "mirror.topics.hello" },
+  ],
 } as const satisfies TopicsByActivity;
