@@ -1,5 +1,14 @@
 {
   "sectionTitle": "Daily Activities",
+  "ageFilter": {
+    "label": "Age group",
+    "title": "Choose an age group",
+    "all": "All ages",
+    "0-12m": "Under 1",
+    "12-24m": "1–2 years",
+    "close": "Close age selector",
+    "cancel": "Close without making changes"
+  },
   "durationMinutes": "{{count}} min",
   "vocabulary": "Words",
   "showTranslationHint": "Show the picture and translation.",
@@ -9,7 +18,11 @@
   "playPhrase": "Play phrase: {{phrase}}",
   "audioUnavailable": "No recording is available for this phrase.",
   "audioPlaybackFailed": "Playback was interrupted. Try again.",
-  "emptyTopic": "There are no phrases in this topic yet.",
+  "unavailable": {
+    "title": "No phrases for this age group yet",
+    "description": "Choose “Show all” to open this activity and reset the age filter for the entire catalog.",
+    "showAll": "Show all"
+  },
   "notFound": {
     "title": "Activity not found",
     "description": "You can choose another activity on the home screen.",

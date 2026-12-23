@@ -1,11 +1,7 @@
-import {
-  ActivityCover,
-  getActivityTopics,
-  type Activity,
-  type ActivityTopic,
-} from "@/entities/activity";
-import { getActivityPhrases, PHRASE_AUDIO, PhraseCard } from "@/entities/phrase";
-import { getTopicWords } from "@/entities/word";
+import { ActivityCover, type Activity, type ActivityTopic } from "@/entities/activity";
+import { PHRASE_AUDIO, PhraseCard } from "@/entities/phrase";
+import { useSettingsStore } from "@/entities/settings";
+import { getFilteredActivity } from "@/features/filter-by-age";
 import { PlayPhraseButton, usePhraseAudio } from "@/features/play-phrase";
 import { IconButton, StyledText } from "@/shared/ui";
 import { PageLayout } from "@/widgets/page-layout";
@@ -14,6 +10,7 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { StyleSheet, View } from "react-native";
 import { ActivityTopics } from "./ActivityTopics";
+import { ActivityUnavailable } from "./ActivityUnavailable";
 import { ActivityWords } from "./ActivityWords";
 
 interface ActivityPageProps {
@@ -25,15 +22,12 @@ export function ActivityPage({ activity }: ActivityPageProps) {
   const { playPhrase, activePhraseId, isBusy, error } = usePhraseAudio();
   const router = useRouter();
   const { t } = useTranslation(["activities", "navigation"]);
-  const topics = getActivityTopics(activityId);
-  const [activeTopicId, setActiveTopicId] = useState<
-    ActivityTopic["id"] | undefined
-  >(topics[0]?.id);
-  const phrases = getActivityPhrases(activityId);
-  const visiblePhrases =
-    activeTopicId === undefined
-      ? phrases
-      : phrases.filter((phrase) => phrase.topicId === activeTopicId);
+  const ageFilter = useSettingsStore((state) => state.ageFilter);
+  const topics = getFilteredActivity(activityId, ageFilter);
+  const [selectedTopicId, setSelectedTopicId] = useState<ActivityTopic["id"]>();
+  const activeTopic =
+    topics.find(({ topic }) => topic.id === selectedTopicId) ?? topics[0];
+  const goHome = () => router.dismissTo("/");
 
   return (
     <PageLayout>
@@ -41,7 +35,7 @@ export function ActivityPage({ activity }: ActivityPageProps) {
         <IconButton
           icon="arrow-back"
           accessibilityLabel={t("navigation:back")}
-          onPress={() => router.dismissTo("/")}
+          onPress={goHome}
         />
         <StyledText
           accessibilityRole="header"
@@ -54,25 +48,27 @@ export function ActivityPage({ activity }: ActivityPageProps) {
       <View style={styles.cover}>
         <ActivityCover image={activity.image} />
       </View>
-      {activeTopicId !== undefined && (
+      {activeTopic ? (
         <>
           <ActivityTopics
-            topics={topics}
-            activeTopicId={activeTopicId}
-            onSelect={setActiveTopicId}
+            topics={topics.map(({ topic }) => topic)}
+            activeTopicId={activeTopic.topic.id}
+            onSelect={setSelectedTopicId}
           />
           <ActivityWords
-            key={activeTopicId}
-            words={getTopicWords(activeTopicId)}
+            key={`${ageFilter}:${activeTopic.topic.id}`}
+            words={activeTopic.words}
           />
         </>
+      ) : (
+        <ActivityUnavailable onGoHome={goHome} />
       )}
-      {error && (
+      {activeTopic && error && (
         <StyledText accessibilityRole="alert" color="error">
           {t(error === "AUDIO_NOT_FOUND" ? "audioUnavailable" : "audioPlaybackFailed")}
         </StyledText>
       )}
-      {visiblePhrases.map((phrase) => (
+      {activeTopic?.phrases.map((phrase) => (
         <PhraseCard
           key={phrase.id}
           phrase={phrase}
@@ -86,9 +82,6 @@ export function ActivityPage({ activity }: ActivityPageProps) {
           }
         />
       ))}
-      {activeTopicId !== undefined && visiblePhrases.length === 0 && (
-        <StyledText color="secondary">{t("emptyTopic")}</StyledText>
-      )}
     </PageLayout>
   );
 }
