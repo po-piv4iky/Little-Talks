@@ -1,0 +1,68 @@
+import type { Phrase } from "../model/phrase.types";
+
+export const HOME_PHRASES: Phrase[] = [
+  {
+    id: "m04-home-carry-p01",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Want to come with me?",
+    russian: "Хочешь со мной?",
+  },
+  {
+    id: "m04-home-carry-p02",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "I'll pick you up.",
+    russian: "Возьму тебя на ручки.",
+  },
+  {
+    id: "m04-home-carry-p03",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Up we go!",
+    russian: "Вот мы и наверху!",
+  },
+  {
+    id: "m04-home-carry-p04",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "I've got you.",
+    russian: "Я тебя держу.",
+  },
+  {
+    id: "m04-home-carry-p05",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Let's take a little tour.",
+    russian: "Давай пройдёмся по квартире.",
+  },
+  {
+    id: "m04-home-carry-p06",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Which way should we go?",
+    russian: "Куда пойдём?",
+  },
+  {
+    id: "m04-home-carry-p07",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "This way?",
+    russian: "Сюда?",
+  },
+  {
+    id: "m04-home-carry-p08",
+    activityId: "home",
+    topicId: "home-carry",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Off we go, little man!",
+    russian: "Ну что, пошли, малыш!",
+  },
+];

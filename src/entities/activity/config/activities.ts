@@ -57,6 +57,61 @@ export const ACTIVITIES: Activity[] = [
     icon: "restaurant-outline",
   },
   {
+    id: "home",
+    title: "home.title",
+    description: "home.description",
+    duration: 2,
+    image: {
+      mobile: require("@/assets/images/activities/mobile/home.jpg"),
+      wide: require("@/assets/images/activities/home.jpg"),
+    },
+    icon: "home-outline",
+  },
+  {
+    id: "mirror",
+    title: "mirror.title",
+    description: "mirror.description",
+    duration: 2,
+    image: {
+      mobile: require("@/assets/images/activities/mobile/mirror.jpg"),
+      wide: require("@/assets/images/activities/mirror.jpg"),
+    },
+    icon: "happy-outline",
+  },
+  {
+    id: "family",
+    title: "family.title",
+    description: "family.description",
+    duration: 4,
+    image: {
+      mobile: require("@/assets/images/activities/mobile/family.jpg"),
+      wide: require("@/assets/images/activities/family.jpg"),
+    },
+    icon: "people-outline",
+  },
+  {
+    id: "table",
+    title: "table.title",
+    description: "table.description",
+    duration: 2,
+    image: {
+      mobile: require("@/assets/images/activities/mobile/table.jpg"),
+      wide: require("@/assets/images/activities/table.jpg"),
+    },
+    icon: "restaurant-outline",
+  },
+  {
+    id: "talk",
+    title: "talk.title",
+    description: "talk.description",
+    duration: 2,
+    image: {
+      mobile: require("@/assets/images/activities/mobile/talk.jpg"),
+      wide: require("@/assets/images/activities/talk.jpg"),
+    },
+    icon: "chatbubbles-outline",
+  },
+  {
     id: "bedtime",
     title: "bedtime.title",
     description: "bedtime.description",
@@ -66,16 +121,5 @@ export const ACTIVITIES: Activity[] = [
       wide: require("@/assets/images/activities/bedtime.jpg"),
     },
     icon: "moon-outline",
-  },
-  {
-    id: "mirror",
-    title: "mirror.title",
-    description: "mirror.description",
-    duration: 2,
-    image: {
-      mobile: require("@/assets/images/words/shared/mirror.png"),
-      wide: require("@/assets/images/words/shared/mirror.png"),
-    },
-    icon: "happy-outline",
   },
 ];

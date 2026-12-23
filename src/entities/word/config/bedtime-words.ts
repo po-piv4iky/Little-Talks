@@ -127,6 +127,50 @@ export const BEDTIME_WORDS_BY_TOPIC = {
       visual: { image: require("@/assets/images/words/shared/rain.png") },
     },
   ],
+  "bedtime-memories": [
+    {
+      id: "m04-bedtime-memories-w01",
+      english: "mirror",
+      russian: "зеркало",
+      phraseIds: ["m04-bedtime-memories-p02"],
+      visual: { image: require("@/assets/images/words/shared/mirror.png") },
+    },
+    {
+      id: "m04-bedtime-memories-w02",
+      english: "smiled",
+      russian: "улыбнулся",
+      phraseIds: ["m04-bedtime-memories-p03"],
+      visual: { image: require("@/assets/images/words/shared/smile.png") },
+    },
+    {
+      id: "m04-bedtime-memories-w03",
+      english: "watched",
+      russian: "наблюдали",
+      phraseIds: ["m04-bedtime-memories-p04"],
+      visual: { icon: "eye-outline" },
+    },
+    {
+      id: "m04-bedtime-memories-w04",
+      english: "soup",
+      russian: "суп",
+      phraseIds: ["m04-bedtime-memories-p04"],
+      visual: { image: require("@/assets/images/words/shared/soup.png") },
+    },
+    {
+      id: "m04-bedtime-memories-w05",
+      english: "laughed",
+      russian: "смеялся",
+      phraseIds: ["m04-bedtime-memories-p06"],
+      visual: { image: require("@/assets/images/words/shared/funny.png") },
+    },
+    {
+      id: "m04-bedtime-memories-w06",
+      english: "favorite",
+      russian: "любимый",
+      phraseIds: ["m04-bedtime-memories-p07"],
+      visual: { icon: "heart-outline" },
+    },
+  ],
   "bedtime-goodnight": [
     {
       id: "bedtime-pillow", english: "a pillow", russian: "подушка",

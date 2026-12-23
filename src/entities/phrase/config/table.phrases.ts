@@ -1,0 +1,68 @@
+import type { Phrase } from "../model/phrase.types";
+
+export const TABLE_PHRASES: Phrase[] = [
+  {
+    id: "m04-table-spoon-p01",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "What's that shiny thing?",
+    russian: "Что это там блестит?",
+  },
+  {
+    id: "m04-table-spoon-p02",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "It's a spoon.",
+    russian: "Это ложка.",
+  },
+  {
+    id: "m04-table-spoon-p03",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "See how it shines?",
+    russian: "Видишь, как она блестит?",
+  },
+  {
+    id: "m04-table-spoon-p04",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "I'll turn it a little.",
+    russian: "Я её чуть-чуть поверну.",
+  },
+  {
+    id: "m04-table-spoon-p05",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Now I can see my face!",
+    russian: "Теперь я вижу своё лицо!",
+  },
+  {
+    id: "m04-table-spoon-p06",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "My face looks so funny.",
+    russian: "Такое смешное у меня лицо!",
+  },
+  {
+    id: "m04-table-spoon-p07",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "It's upside down!",
+    russian: "Оно вверх ногами!",
+  },
+  {
+    id: "m04-table-spoon-p08",
+    activityId: "table",
+    topicId: "table-spoon",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "What a silly spoon!",
+    russian: "Какая забавная ложка!",
+  },
+];

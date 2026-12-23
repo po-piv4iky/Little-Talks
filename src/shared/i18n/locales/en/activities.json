@@ -79,6 +79,35 @@
       "finished": "Finishing lunch"
     }
   },
+  "home": {
+    "title": "Around the House",
+    "description": "Explore the rooms together, one detail at a time",
+    "topics": {
+      "carry": "In Daddy's arms"
+    }
+  },
+  "family": {
+    "title": "Time with Mommy",
+    "description": "Find Mommy, chat with her and watch what she does",
+    "topics": {
+      "find": "Where's Mommy?",
+      "cooking": "Mommy's cooking"
+    }
+  },
+  "table": {
+    "title": "What's on the Table?",
+    "description": "Notice familiar objects, colors, shapes and patterns",
+    "topics": {
+      "spoon": "The shiny spoon"
+    }
+  },
+  "talk": {
+    "title": "Our Little Chats",
+    "description": "Respond to coos, pauses, smiles and giggles",
+    "topics": {
+      "replies": "Little replies"
+    }
+  },
   "bedtime": {
     "title": "Bedtime",
     "description": "Slow down, relax and get ready for sleep",
@@ -86,6 +115,7 @@
       "pajamas": "Putting on pajamas",
       "story": "Reading a story",
       "night": "Looking at the night sky",
+      "memories": "Our day together",
       "goodnight": "Saying goodnight"
     }
   },

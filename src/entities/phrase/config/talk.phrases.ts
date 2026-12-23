@@ -1,0 +1,68 @@
+import type { Phrase } from "../model/phrase.types";
+
+export const TALK_PHRASES: Phrase[] = [
+  {
+    id: "m04-talk-replies-p01",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Oh, really?",
+    russian: "Ой, правда?",
+  },
+  {
+    id: "m04-talk-replies-p02",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "You think so?",
+    russian: "Ты так думаешь?",
+  },
+  {
+    id: "m04-talk-replies-p03",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "Tell me more.",
+    russian: "Расскажи ещё.",
+  },
+  {
+    id: "m04-talk-replies-p04",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "I'm listening.",
+    russian: "Я слушаю.",
+  },
+  {
+    id: "m04-talk-replies-p05",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "And then what happened?",
+    russian: "А что потом случилось?",
+  },
+  {
+    id: "m04-talk-replies-p06",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "No way!",
+    russian: "Да ладно!",
+  },
+  {
+    id: "m04-talk-replies-p07",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "What a story!",
+    russian: "Вот так история!",
+  },
+  {
+    id: "m04-talk-replies-p08",
+    activityId: "talk",
+    topicId: "talk-replies",
+    ageGroups: ["0-12m", "12-24m"],
+    english: "I'm glad you told me.",
+    russian: "Как хорошо, что ты мне рассказал.",
+  },
+];

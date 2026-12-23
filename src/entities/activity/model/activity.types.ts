@@ -7,8 +7,12 @@ export type ActivityId =
   | "body"
   | "play"
   | "meal"
-  | "bedtime"
-  | "mirror";
+  | "home"
+  | "mirror"
+  | "family"
+  | "table"
+  | "talk"
+  | "bedtime";
 
 export type Activity = {
   id: ActivityId;
